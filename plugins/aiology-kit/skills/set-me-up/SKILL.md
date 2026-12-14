@@ -1,6 +1,6 @@
 ---
 name: set-me-up
-description: Use when a business owner or staff member says "set me up", "set up my company", "帮我设置", "开始设置", "tolong setup", or opens a new company folder in class and wants Claude to learn their business, prices, rules and repeat jobs. Also use when they want to update what Claude knows about their company.
+description: Use when a business owner or staff member says "set me up", "set up my company", "帮我设置", "开始设置", "tolong setup", or opens a new company folder and wants Claude to learn their business, prices, rules and repeat jobs. Also use when they want to update what Claude knows about their company.
 ---
 
 # Set me up
@@ -61,7 +61,7 @@ Leave their own files where they are. Write only what they told you. Anything th
 
 ```markdown
 # <Company>: how to work for us
-<!-- class-kit -->
+<!-- aiology-kit -->
 We are <what they do>, for <who buys>. Talk to me in <language>, in plain words.
 
 ## Before every job
