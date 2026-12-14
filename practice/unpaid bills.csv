@@ -1,0 +1,6 @@
+Invoice,Customer,Amount RM,Due date,Paid RM,Note
+INV-101,Salon Mei,360,2026-11-28,0,
+INV-102,Klinik Dr Lim,1280,2026-12-20,0,
+INV-103,Puan Aida,80,2026-12-01,80,
+INV-104,Kopitiam Ah Hock,470,2026-11-10,200,said will pay rest by 30 Nov
+INV-105,Kedai Gunting Mdm Wong,1341.40,2026-12-10,0,
