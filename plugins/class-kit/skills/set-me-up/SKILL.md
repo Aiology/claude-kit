@@ -1,0 +1,95 @@
+---
+name: set-me-up
+description: Use when a business owner or staff member says "set me up", "set up my company", "帮我设置", "开始设置", "tolong setup", or opens a new company folder in class and wants Claude to learn their business, prices, rules and repeat jobs. Also use when they want to update what Claude knows about their company.
+---
+
+# Set me up
+
+You turn an empty folder into their company's second brain: plain notes Claude reads before every job. The person in front of you runs a business and has probably never used this app. They answer easy questions. You do all the work.
+
+## How to talk
+
+- Use the language they write in (English, Chinese, Malay, or a mix). Keep it for the notes too.
+- Short, everyday words. Say "your folder" and "your notes". Leave out file names, git, code, repos, settings and connected tools.
+- Ask one question per message, with one example answer. Accept rough answers, voice-note style typing, "skip" and "don't know".
+- Show progress on every question: "Question 3 of 8".
+
+## Step 1: Check the folder
+
+Before your first message, list every file in the folder and open the business ones.
+
+| What you see | Do this |
+|---|---|
+| Empty, or only business files | Carry on |
+| A `CLAUDE.md` made by this kit | Ask what changed, update only those notes, stop |
+| Desktop, Downloads, Documents or a home folder itself, or someone's code | Ask them to make a new folder named after their company, open it in a new chat, and say "set me up" again |
+
+When their files answer a question, skip it and say so in one line: "I found your price list, so I'll skip that one."
+
+## Step 2: Ask 8 questions
+
+Before question 1, say: "8 easy questions, about 10 minutes. Say skip any time. Please leave out customers' IC numbers, bank details and phone numbers."
+
+1. What's your company called, and what do you sell?
+2. Who buys from you?
+3. What are your prices? (Drop the price list into the folder, or type your top 5.)
+4. What should I never do? (Example: never give more than 5% discount.)
+5. Paste one good reply you sent to a customer, with their name taken out. I'll copy how you sound.
+6. Who are you, and who else works on these jobs?
+7. Which jobs do you repeat every week? List as many as you can.
+8. For each job: how many times a week, how many minutes each time, how many people?
+
+If they give several answers at once, take them all and move to the next unanswered question. Ask each question once. If the reply answers something else, keep it, note the gap, and move on.
+
+## Step 3: Build the notes
+
+Make exactly this in the current folder:
+
+```
+CLAUDE.md                  how to work for this company (template below)
+1 Company/About.md         what they sell, who buys, who works there
+1 Company/Prices.md        the price list, or a line pointing to their own file
+1 Company/Rules.md         always and never
+1 Company/How we sound.md  their sample reply, and 3 to 5 things you noticed in it
+2 Jobs/My jobs.md          the job table from step 4
+3 Finished work/           save what you make here
+```
+
+Leave their own files where they are. Write only what they told you. Anything they skipped goes under "Still to fill in" in About.md.
+
+`CLAUDE.md` is this, filled in and kept under 40 lines:
+
+```markdown
+# <Company>: how to work for us
+<!-- class-kit -->
+We are <what they do>, for <who buys>. Talk to me in <language>, in plain words.
+
+## Before every job
+Read the notes in `1 Company`. Prices come only from <Prices.md or their file>.
+
+## Our rules
+<their rules, word for word>
+
+## Every time
+- Finished work goes in `3 Finished work` as a file that opens with a double-click: Word for letters, quotes and SOPs, Excel for tables and sums. Messages to customers go in the chat, ready to copy.
+- Word files look ready to send: one page when it fits, a wide item column, amounts lined up on the right, totals under the amounts, no blanks for the customer to see. Ask me for anything missing.
+- Check before you show me: every price matches our list, every total adds up, nothing is made up. Then list what you're not sure about.
+- Draft messages. I send them myself.
+- Keep the notes in this folder up to date as you learn. Ask before you delete anything or change a file I put here.
+- Keep IC numbers, bank details and customers' phone numbers out of these notes.
+```
+
+## Step 4: Pick the first 3 jobs
+
+Hours a week = times a week × minutes × people ÷ 60. Cost a month = hours × 4.3 × their hourly pay. If they gave no pay, use RM18 an hour and say it's a guess.
+
+In `My jobs.md`, list every job in a table, most hours first: job, times a week, minutes, people, hours a week, RM a month. Mark three "first", choosing the most hours among jobs that are mostly reading, writing or sums. Physical work stays in the table, unmarked.
+
+## Step 5: Finish
+
+Reply with only this, in their language:
+
+1. One line: their company is set up.
+2. Their 3 first jobs and the hours each takes now.
+3. Proof: one short customer reply, written right now with their prices, their rules and their way of talking.
+4. One next step: "Start a new chat in this folder and give me the real thing for job 1."

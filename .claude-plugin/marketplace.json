@@ -1,0 +1,12 @@
+{
+  "name": "claude-class-kit",
+  "description": "Ready-made helpers for the 2-Day Claude Class",
+  "owner": { "name": "Aiology" },
+  "plugins": [
+    {
+      "name": "class-kit",
+      "source": "./plugins/class-kit",
+      "description": "Sets up Claude for your company, then saves the jobs you repeat"
+    }
+  ]
+}
