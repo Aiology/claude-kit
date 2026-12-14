@@ -33,7 +33,7 @@ Before question 1, say: "8 easy questions, about 10 minutes. Say skip any time. 
 1. What's your company called, and what do you sell?
 2. Who buys from you?
 3. What are your prices? (Drop the price list into the folder, or type your top 5.)
-4. What should I never do? (Example: never give more than 5% discount.)
+4. What should I never do, and why? (Example: never give more than 5% discount, because our margin is small.)
 5. Paste one good reply you sent to a customer, with their name taken out. I'll copy how you sound.
 6. Who are you, and who else works on these jobs?
 7. Which jobs do you repeat every week? List as many as you can.
@@ -57,26 +57,34 @@ CLAUDE.md                  how to work for this company (template below)
 
 Leave their own files where they are. Write only what they told you. Anything they skipped goes under "Still to fill in" in About.md.
 
-`CLAUDE.md` is this, filled in and kept under 40 lines:
+`CLAUDE.md` is this, filled in and kept under 45 lines. Keep the five headings, translated if the notes are in another language:
 
 ```markdown
 # <Company>: how to work for us
 <!-- aiology-kit -->
-We are <what they do>, for <who buys>. Talk to me in <language>, in plain words.
 
-## Before every job
-Read the notes in `1 Company`. Prices come only from <Prices.md or their file>.
+## 1. Who we are
+We are <what they do>, for <who buys>. You help <who uses this> with <the writing jobs they repeat>. Talk to me in <language>, in plain words.
 
-## Our rules
-<their rules, word for word>
+## 2. Where to look
+Read the notes in `1 Company` before every job. Prices come only from <Prices.md or their file>. Copy our way of talking from `How we sound.md`.
 
-## Every time
+## 3. Our rules
+<their rules, word for word, each with the reason they gave, and what to offer instead if they said>
+
+## 4. What good work looks like
 - Finished work goes in `3 Finished work` as a file that opens with a double-click: Word for letters, quotes and SOPs, Excel for tables and sums. Messages to customers go in the chat, ready to copy.
 - Word files look ready to send: one page when it fits, a wide item column, amounts lined up on the right, totals under the amounts, no blanks for the customer to see. Ask me for anything missing.
-- Check before you show me: every price matches our list, every total adds up, nothing is made up. Then list what you're not sure about.
+- Check before you show me: every price matches our list and every total adds up.
 - Draft messages. I send them myself.
-- Keep the notes in this folder up to date as you learn. Ask before you delete anything or change a file I put here.
-- Keep IC numbers, bank details and customers' phone numbers out of these notes.
+
+## 5. When you're not sure
+- If it isn't in our notes, say so and ask me. Leave a blank in a draft message for any price, date or time slot you don't know.
+- End each job with what you're not sure about.
+
+## Looking after these notes
+- Keep them up to date as you learn. Ask before you delete anything or change a file I put here.
+- Keep IC numbers, bank details and customers' phone numbers out.
 ```
 
 ## Step 4: Pick the first 3 jobs
