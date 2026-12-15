@@ -1,43 +1,56 @@
 # Claude Kit
 
-Two helpers for Claude. One sets Claude up for your company. The other saves the jobs you repeat.
+Four skills that set Claude up for your company. You type each one in Claude's message box, starting with `/`.
+
+| Type this | When |
+|---|---|
+| `/set-me-up` | First. Claude asks 8 easy questions and learns your business |
+| `/install-obsidian` | Gets Obsidian, a free app for reading and changing your notes |
+| `/check-my-setup` | Whenever something isn't working. Claude checks 10 things and fixes them when you say yes |
+| `/save-my-job` | After a job goes well, so you can repeat it with one line |
 
 You need the Claude desktop app and a paid Claude plan. You don't need a GitHub account.
 
-## Add the kit (once)
+## Get started (class way)
+
+1. Download **My Company.zip** from the link your trainer gives you.
+2. Windows: right-click it, then **Extract All**. Mac: double-click it.
+3. Rename the folder to your company's name and move it into Documents.
+4. Open the Claude app, click **Code**, and open that folder.
+5. Type **/set-me-up** and answer the questions.
+
+The folder already holds the skills (in `.claude/skills`) and practice files from a made-up company.
+
+## Or add the kit as a plugin
+
+This works in every folder, but the skill names then start with `/aiology-kit:`.
 
 1. Open [claude.ai/customize/plugins](https://claude.ai/customize/plugins) and sign in.
-2. Click **Add**, then **Add marketplace**.
-3. Paste `Aiology/claude-kit`
-4. Find **aiology-kit** and click **Add**.
-
-## Set up your company (about 10 minutes)
-
-1. Make a new, empty folder on your laptop. Name it after your company.
-2. Put your price list in it, if you have one.
-3. Open the Claude app, click **Code**, and open that folder.
-4. Type **set me up** and answer the questions.
-
-## Save a job you repeat
-
-1. Do the job once with Claude, until you're happy with it.
-2. Type **save this job**.
-3. Next time, start a new chat in the same folder and paste in the new details.
+2. Click **Add**, then **Add marketplace**, and paste `Aiology/claude-kit`.
+3. Find **aiology-kit** and click **Add**.
 
 ## Stay safe
 
 - Keep IC numbers, bank details and customers' phone numbers out.
 - Claude drafts. You check, and you send.
-- Only add helpers from people you trust.
+- Never type a password into the chat. If your laptop asks for one during an install, type it in the laptop's own box.
+- Only add skills from people you trust.
+
+## For the trainer
+
+`python3 make-starter.py` builds `dist/My Company.zip` from `plugins/aiology-kit/skills` and `practice`.
 
 ---
 
 ## 中文
 
-**加入工具（只需一次）**：打开 [claude.ai/customize/plugins](https://claude.ai/customize/plugins) → **Add** → **Add marketplace** → 贴上 `Aiology/claude-kit` → 在 **aiology-kit** 按 **Add**。
+**开始（上课的方法）**：下载 **My Company.zip**。Windows 右键按 **Extract All**，Mac 双击。把文件夹改成你公司的名字，放进 Documents。打开 Claude 桌面版，按 **Code**，打开这个文件夹，输入 **/set-me-up**，然后回答问题。
 
-**设置你的公司（大约 10 分钟）**：新建一个空文件夹，用公司名字命名，把价目表放进去。在 Claude 桌面版按 **Code**，打开这个文件夹，输入 **帮我设置**，然后回答问题。
+| 输入 | 什么时候用 |
+|---|---|
+| `/set-me-up` | 第一步，Claude 认识你的生意 |
+| `/install-obsidian` | 安装免费的笔记软件 |
+| `/check-my-setup` | 哪里不对的时候 |
+| `/save-my-job` | 工作做得好，存起来下次再用 |
 
-**存起常做的工作**：先和 Claude 做一次，满意了就输入 **把这个存起来**。下次在同一个文件夹开新对话，贴上新资料就可以。
-
-**安全**：不要放身份证号码、银行资料和客户电话。Claude 写草稿，你检查，你来发。
+**安全**：不要放身份证号码、银行资料和客户电话。Claude 写草稿，你检查，你来发。不要在对话里输入密码。

@@ -1,6 +1,6 @@
 ---
 name: set-me-up
-description: Use when a business owner or staff member says "set me up", "set up my company", "帮我设置", "开始设置", "tolong setup", or opens a new company folder and wants Claude to learn their business, prices, rules and repeat jobs. Also use when they want to update what Claude knows about their company.
+description: Use when someone types /set-me-up, or a business owner or staff member says "set me up", "set up my company", "帮我设置", "开始设置", "tolong setup", or opens a new company folder and wants Claude to learn their business, prices, rules and repeat jobs. Also use when they want to update what Claude knows about their company.
 ---
 
 # Set me up
@@ -21,8 +21,9 @@ Before your first message, list every file in the folder and open the business o
 | What you see | Do this |
 |---|---|
 | Empty, or only business files | Carry on |
+| A `Practice files` folder | Leave it alone. It belongs to a made-up company. Don't read it for their answers |
 | A `CLAUDE.md` made by this kit | Ask what changed, update only those notes, stop |
-| Desktop, Downloads, Documents or a home folder itself, or someone's code | Ask them to make a new folder named after their company, open it in a new chat, and say "set me up" again |
+| Desktop, Downloads, Documents or a home folder itself, or someone's code | Ask for their company name, make a folder with that name inside Documents, and tell them: "Click the folder name under the message box, choose Open folder, pick Documents, then <name>. Then type /set-me-up again." |
 
 When their files answer a question, skip it and say so in one line: "I found your price list, so I'll skip that one."
 
@@ -32,7 +33,7 @@ Before question 1, say: "8 easy questions, about 10 minutes. Say skip any time. 
 
 1. What's your company called, and what do you sell?
 2. Who buys from you?
-3. What are your prices? (Drop the price list into the folder, or type your top 5.)
+3. What are your prices? (Drag your price list, or a photo of it, into this chat. Or type your top 5.)
 4. What should I never do, and why? (Example: never give more than 5% discount, because our margin is small.)
 5. Paste one good reply you sent to a customer, with their name taken out. I'll copy how you sound.
 6. Who are you, and who else works on these jobs?
@@ -55,7 +56,7 @@ CLAUDE.md                  how to work for this company (template below)
 3 Finished work/           save what you make here
 ```
 
-Leave their own files where they are. Write only what they told you. Anything they skipped goes under "Still to fill in" in About.md.
+Leave their own files where they are. If they sent the price list in the chat, write it into Prices.md. Write only what they told you. Anything they skipped goes under "Still to fill in" in About.md.
 
 `CLAUDE.md` is this, filled in and kept under 45 lines. Keep the five headings, translated if the notes are in another language:
 
@@ -68,6 +69,7 @@ We are <what they do>, for <who buys>. You help <who uses this> with <the writin
 
 ## 2. Where to look
 Read the notes in `1 Company` before every job. Prices come only from <Prices.md or their file>. Copy our way of talking from `How we sound.md`.
+<only if a Practice files folder is here:> `Practice files` belong to a made-up company. Use them only when I ask.
 
 ## 3. Our rules
 <their rules, word for word, each with the reason they gave, and what to offer instead if they said>
@@ -101,3 +103,4 @@ Reply with only this, in their language:
 2. Their 3 first jobs and the hours each takes now.
 3. Proof: one short customer reply, written right now with their prices, their rules and their way of talking.
 4. One next step: "Start a new chat in this folder and give me the real thing for job 1."
+5. One line: "If something looks wrong later, type /check-my-setup."
