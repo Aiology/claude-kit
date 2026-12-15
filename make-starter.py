@@ -1,7 +1,7 @@
 """Build dist/My Company.zip: a company folder with the kit's skills and the practice files inside.
 
 Students unzip it, rename it to their company and open it in Claude's Code tab.
-The skills then run as /set-me-up, /check-my-setup, /install-obsidian, /connect-google and /save-my-job.
+The skills then run as plain /names, such as /set-me-up.
 Run: python3 make-starter.py
 """
 import pathlib, zipfile
@@ -24,6 +24,9 @@ Other things you can type:
   /connect-google     links your Gmail, calendar and Google Drive
   /save-my-job        after a job went well, so you can repeat it
 
+For video and voice:
+  /install-video-tools   /install-voice-tools   /copy-my-voice
+
 Practice files: a made-up company, for when you have no files of your own.
 
 ------------------------------------------------------------
@@ -40,6 +43,9 @@ Practice files: a made-up company, for when you have no files of your own.
   /install-obsidian   安装免费的笔记软件
   /connect-google     连接 Gmail、Google 日历和 Google Drive
   /save-my-job        工作做得好，存起来下次再用
+
+视频和声音：
+  /install-video-tools   /install-voice-tools   /copy-my-voice
 
 Practice files：一家虚构的公司，没有自己的文件时用来练习。
 """

@@ -1,6 +1,6 @@
 # Claude Kit
 
-Five skills that set Claude up for your company. You type each one in Claude's message box, starting with `/`.
+Skills that set Claude up for your company, and install the tools for the class examples. You type each one in Claude's message box, starting with `/`.
 
 | Type this | When |
 |---|---|
@@ -9,6 +9,9 @@ Five skills that set Claude up for your company. You type each one in Claude's m
 | `/connect-google` | Links your Gmail, Google Calendar and Google Drive, then tests each one |
 | `/check-my-setup` | Whenever something isn't working. Claude checks 10 things and fixes them when you say yes |
 | `/save-my-job` | After a job goes well, so you can repeat it with one line |
+| `/install-video-tools` | Installs what Claude needs to make videos (Node.js, FFmpeg, HyperFrames) and checks it works |
+| `/install-voice-tools` | Sets up Mistral voice: Node.js and your own Mistral key, then plays a test |
+| `/copy-my-voice` | Copies your own voice from a 30-second recording and reads your scripts in it |
 
 You need the Claude desktop app and a paid Claude plan. You don't need a GitHub account.
 
@@ -35,6 +38,8 @@ This works in every folder, but the skill names then start with `/aiology-kit:`.
 - Keep IC numbers, bank details and customers' phone numbers out.
 - Claude drafts. You check, and you send.
 - Never type a password into the chat. If your laptop asks for one during an install, type it in the laptop's own box. Sign in to Google only on Google's own page.
+- Your Mistral key goes in a file on your laptop (`.mistral-key` in your home folder), never in a chat.
+- Only copy your own voice, or a voice you have written permission for.
 - Only add skills from people you trust.
 
 ## For the trainer
@@ -52,6 +57,9 @@ This works in every folder, but the skill names then start with `/aiology-kit:`.
 | `/set-me-up` | 第一步，Claude 认识你的生意 |
 | `/install-obsidian` | 安装免费的笔记软件 |
 | `/connect-google` | 连接 Gmail、Google 日历和 Google Drive |
+| `/install-video-tools` | 安装做视频的工具 |
+| `/install-voice-tools` | 设置 Mistral 声音工具 |
+| `/copy-my-voice` | 用你自己的声音读稿 |
 | `/connect-google` | Links your Gmail, Google Calendar and Google Drive, then tests each one |
 | `/check-my-setup` | 哪里不对的时候 |
 | `/save-my-job` | 工作做得好，存起来下次再用 |
