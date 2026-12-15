@@ -103,4 +103,4 @@ Reply with only this, in their language:
 2. Their 3 first jobs and the hours each takes now.
 3. Proof: one short customer reply, written right now with their prices, their rules and their way of talking.
 4. One next step: "Start a new chat in this folder and give me the real thing for job 1."
-5. One line: "If something looks wrong later, type /check-my-setup."
+5. One line: "Next, type /install-obsidian to read and change your notes in a free app. If something looks wrong later, type /check-my-setup."

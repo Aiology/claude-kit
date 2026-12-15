@@ -22,6 +22,7 @@ Other things you can type:
   /check-my-setup     when something isn't working
   /install-obsidian   gets the free app for reading your notes
   /connect-google     links your Gmail, calendar and Google Drive
+  /set-up-my-phone    use Claude from your phone
   /save-my-job        after a job went well, so you can repeat it
 
 For video and voice:
@@ -42,6 +43,7 @@ Practice files: a made-up company, for when you have no files of your own.
   /check-my-setup     哪里不对的时候
   /install-obsidian   安装免费的笔记软件
   /connect-google     连接 Gmail、Google 日历和 Google Drive
+  /set-up-my-phone    用手机使用 Claude
   /save-my-job        工作做得好，存起来下次再用
 
 视频和声音：

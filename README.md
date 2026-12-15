@@ -7,6 +7,7 @@ Skills that set Claude up for your company, and install the tools for the class 
 | `/set-me-up` | First. Claude asks 8 easy questions and learns your business |
 | `/install-obsidian` | Gets Obsidian, a free app for reading and changing your notes |
 | `/connect-google` | Links your Gmail, Google Calendar and Google Drive, then tests each one |
+| `/set-up-my-phone` | Lets your phone control Claude on this laptop, and makes a copy of your notes for Claude chat when the laptop is off |
 | `/check-my-setup` | Whenever something isn't working. Claude checks 10 things and fixes them when you say yes |
 | `/save-my-job` | After a job goes well, so you can repeat it with one line |
 | `/install-video-tools` | Installs what Claude needs to make videos (Node.js, FFmpeg, HyperFrames) and checks it works |
@@ -57,10 +58,10 @@ This works in every folder, but the skill names then start with `/aiology-kit:`.
 | `/set-me-up` | 第一步，Claude 认识你的生意 |
 | `/install-obsidian` | 安装免费的笔记软件 |
 | `/connect-google` | 连接 Gmail、Google 日历和 Google Drive |
+| `/set-up-my-phone` | 用手机控制电脑上的 Claude |
 | `/install-video-tools` | 安装做视频的工具 |
 | `/install-voice-tools` | 设置 Mistral 声音工具 |
 | `/copy-my-voice` | 用你自己的声音读稿 |
-| `/connect-google` | Links your Gmail, Google Calendar and Google Drive, then tests each one |
 | `/check-my-setup` | 哪里不对的时候 |
 | `/save-my-job` | 工作做得好，存起来下次再用 |
 

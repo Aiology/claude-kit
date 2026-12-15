@@ -70,7 +70,7 @@ The app itself is outside the folder. When they describe one of these, give the 
 | Code asks me to upgrade | You're signed in with a free account. Sign out and sign in with your paid one |
 | Claude looks stuck | Scroll down: there may be a question or an Allow button waiting for you |
 | It says I reached my limit | Wait until the time it shows, or follow along on your neighbour's screen |
-| My phone can't see the chat | The laptop must be on, awake and online, with Claude open |
+| My phone can't see the chat, or Claude doesn't work when the laptop is off | Type /set-up-my-phone |
 | Obsidian shows nothing | In Obsidian, click Open folder as vault and choose this company folder |
 | Claude can't see my Gmail, calendar or Google Drive | Type /connect-google |
 
