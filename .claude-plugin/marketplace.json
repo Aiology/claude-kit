@@ -1,12 +1,12 @@
 {
   "name": "claude-kit",
-  "description": "Four skills that set Claude up for your company",
+  "description": "Five skills that set Claude up for your company",
   "owner": { "name": "Aiology" },
   "plugins": [
     {
       "name": "aiology-kit",
       "source": "./plugins/aiology-kit",
-      "description": "Sets up Claude for your company, checks and fixes the setup, installs Obsidian, and saves the jobs you repeat"
+      "description": "Sets up Claude for your company, checks and fixes the setup, installs Obsidian, connects Google, and saves the jobs you repeat"
     }
   ]
 }

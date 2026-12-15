@@ -1,11 +1,12 @@
 # Claude Kit
 
-Four skills that set Claude up for your company. You type each one in Claude's message box, starting with `/`.
+Five skills that set Claude up for your company. You type each one in Claude's message box, starting with `/`.
 
 | Type this | When |
 |---|---|
 | `/set-me-up` | First. Claude asks 8 easy questions and learns your business |
 | `/install-obsidian` | Gets Obsidian, a free app for reading and changing your notes |
+| `/connect-google` | Links your Gmail, Google Calendar and Google Drive, then tests each one |
 | `/check-my-setup` | Whenever something isn't working. Claude checks 10 things and fixes them when you say yes |
 | `/save-my-job` | After a job goes well, so you can repeat it with one line |
 
@@ -33,7 +34,7 @@ This works in every folder, but the skill names then start with `/aiology-kit:`.
 
 - Keep IC numbers, bank details and customers' phone numbers out.
 - Claude drafts. You check, and you send.
-- Never type a password into the chat. If your laptop asks for one during an install, type it in the laptop's own box.
+- Never type a password into the chat. If your laptop asks for one during an install, type it in the laptop's own box. Sign in to Google only on Google's own page.
 - Only add skills from people you trust.
 
 ## For the trainer
@@ -50,6 +51,8 @@ This works in every folder, but the skill names then start with `/aiology-kit:`.
 |---|---|
 | `/set-me-up` | 第一步，Claude 认识你的生意 |
 | `/install-obsidian` | 安装免费的笔记软件 |
+| `/connect-google` | 连接 Gmail、Google 日历和 Google Drive |
+| `/connect-google` | Links your Gmail, Google Calendar and Google Drive, then tests each one |
 | `/check-my-setup` | 哪里不对的时候 |
 | `/save-my-job` | 工作做得好，存起来下次再用 |
 
