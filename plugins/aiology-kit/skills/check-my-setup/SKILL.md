@@ -36,6 +36,16 @@ Otherwise run these 10 checks:
 
 If they told you what's wrong ("it doesn't know my prices"), find that cause first and put it at the top.
 
+### Apps they added
+
+Check these only when they mention one, or it's set up here. Add any problem to the same list in step 2. Never open or show `.mcp.json` or the WhatsApp password file.
+
+| App | It works when | If not |
+|---|---|---|
+| ArtCraft apps | The app they need is in `ArtCraft\<App>` under `%LOCALAPPDATA%\Programs` or Program Files (Mac: `<App>.app` in Applications) | Type /install-artcraft. If a file looks wrong in the app, keep the copy and open it in Word or Excel: the apps are early versions |
+| WhatsApp | `.mcp.json` here has a `whatsapp` entry, GOWA answers at `http://127.0.0.1:3000/app/info` (with the password from `gowa/.env` in the home folder), and the WhatsApp status says logged in | Not running: run `start-gowa` in the home folder's `gowa` folder. Logged out: type /connect-whatsapp to link the spare phone again. No entry: type /connect-whatsapp |
+| Metricool | A Metricool tool is found, and its brand list shows Instagram or Facebook connected | Type /connect-metricool. Posts won't schedule after 20 this month on the free plan: that's the limit, not a fault |
+
 ## Step 2: Report
 
 Reply in exactly this shape, in their language:
@@ -73,5 +83,8 @@ The app itself is outside the folder. When they describe one of these, give the 
 | My phone can't see the chat, or Claude doesn't work when the laptop is off | Type /set-up-my-phone |
 | Obsidian shows nothing | In Obsidian, click Open folder as vault and choose this company folder |
 | Claude can't see my Gmail, calendar or Google Drive | Type /connect-google |
+| I can't open the Word, Excel or picture file Claude made | Type /install-artcraft, or open it in Word or Excel if you have them |
+| Claude can't see my WhatsApp, or WhatsApp stopped after a restart | Double-click start-gowa in the gowa folder in your home folder, then start a new chat. Still stuck: type /connect-whatsapp |
+| Claude can't see Metricool or my posts | Type /connect-metricool |
 
 If it's in neither list, say what you checked, then give them one line to show the trainer: what they did and what they saw.

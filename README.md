@@ -13,6 +13,9 @@ Skills that set Claude up for your company, and install the tools for the class 
 | `/install-video-tools` | Installs what Claude needs to make videos (Node.js, FFmpeg, HyperFrames) and checks it works |
 | `/install-voice-tools` | Sets up Mistral voice: Node.js and your own Mistral key, then plays a test |
 | `/copy-my-voice` | Copies your own voice from a 30-second recording and reads your scripts in it |
+| `/install-artcraft` | Installs free apps to open and change the files Claude makes: WordCraft (like Word), GridCraft (like Excel), PhotoCraft (like Photoshop), PdfCraft. Early versions: check files before you send them |
+| `/connect-whatsapp` | Links a spare WhatsApp number (with GOWA, not made by WhatsApp), so Claude drafts replies, follows up missed calls and starts calls, each only after your yes |
+| `/connect-metricool` | Connects Metricool, so Claude plans your Instagram and Facebook posts and saves them for you to check. Free plan: 20 scheduled posts a month |
 
 You need the Claude desktop app and a paid Claude plan. You don't need a GitHub account.
 
@@ -41,6 +44,7 @@ This works in every folder, but the skill names then start with `/aiology-kit:`.
 - Never type a password into the chat. If your laptop asks for one during an install, type it in the laptop's own box. Sign in to Google only on Google's own page.
 - Your Mistral key goes in a file on your laptop (`.mistral-key` in your home folder), never in a chat.
 - Only copy your own voice, or a voice you have written permission for.
+- WhatsApp can block a number that uses an unofficial app like GOWA. Use a spare number, never your main one. Record a call only when everyone agrees.
 - Only add skills from people you trust.
 
 ## For the trainer
@@ -62,6 +66,9 @@ This works in every folder, but the skill names then start with `/aiology-kit:`.
 | `/install-video-tools` | 安装做视频的工具 |
 | `/install-voice-tools` | 设置 Mistral 声音工具 |
 | `/copy-my-voice` | 用你自己的声音读稿 |
+| `/install-artcraft` | 安装免费软件，打开和修改 Claude 做的 Word、Excel 和图片（试用版，发出前要检查） |
+| `/connect-whatsapp` | 连接一个备用 WhatsApp 号码，Claude 写回复、跟进未接电话，你同意才发 |
+| `/connect-metricool` | 连接 Metricool，Claude 帮你安排 Instagram 和 Facebook 帖子，你检查后才排期 |
 | `/check-my-setup` | 哪里不对的时候 |
 | `/save-my-job` | 工作做得好，存起来下次再用 |
 

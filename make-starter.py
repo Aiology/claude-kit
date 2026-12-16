@@ -28,6 +28,11 @@ Other things you can type:
 For video and voice:
   /install-video-tools   /install-voice-tools   /copy-my-voice
 
+More apps:
+  /install-artcraft    free apps to open the Word, Excel and picture files
+  /connect-whatsapp    WhatsApp on a spare number (you say yes to every message)
+  /connect-metricool   plan and schedule your Instagram and Facebook posts
+
 Practice files: a made-up company, for when you have no files of your own.
 
 ------------------------------------------------------------
@@ -48,6 +53,11 @@ Practice files: a made-up company, for when you have no files of your own.
 
 视频和声音：
   /install-video-tools   /install-voice-tools   /copy-my-voice
+
+其他软件：
+  /install-artcraft    免费软件，打开 Word、Excel 和图片
+  /connect-whatsapp    用备用号码连接 WhatsApp（每条信息你同意才发）
+  /connect-metricool   安排 Instagram 和 Facebook 帖子
 
 Practice files：一家虚构的公司，没有自己的文件时用来练习。
 """
