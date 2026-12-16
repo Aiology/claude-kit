@@ -141,7 +141,7 @@ If the tools aren't there: check GOWA is running (step 1), then that `.mcp.json`
 
 **1. Who is waiting.** List chats, keep the ones where the last message isn't from them, and read each. Draft a reply for each from the notes in `1 Company` (prices only from the price list; leave a blank for anything not in it). Show each draft with the person's name. Send one only after a yes to that draft.
 
-**2. Missed calls.** The call list isn't in the WhatsApp tools, so ask GOWA directly: `GET /call/logs?limit=50`. Keep calls in, not from them (`is_from_me` false), from the last day. GOWA doesn't mark which were missed, and only sees calls while it's running: count a call as missed if there's no later message or call from them in that chat, and ask them to confirm the list. Draft a short WhatsApp follow-up for each. Send only after a yes to each.
+**2. Missed calls.** The call list isn't in the WhatsApp tools, so ask GOWA directly: `GET /call/logs?limit=50`. Keep calls in, not from them (`is_from_me` false), from the last day. GOWA doesn't mark which were missed, and only sees calls while it's running: count a call as missed if nobody on this side sent a message or made a call back to them after it, and ask them to confirm the list. Draft a short WhatsApp follow-up for each. Send only after a yes to each.
 
 **3. A call (early test feature).** Calls aren't in the WhatsApp tools either. After a yes to the name and number:
 
