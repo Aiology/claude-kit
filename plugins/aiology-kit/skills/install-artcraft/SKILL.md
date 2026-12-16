@@ -1,6 +1,6 @@
 ---
 name: install-artcraft
-description: Use when someone types /install-artcraft, or wants free apps to open and change the Word, Excel, picture or PDF files Claude makes (the quotation, receipt and ad picture examples from class), or asks to install WordCraft, GridCraft, PhotoCraft, PdfCraft or ArtCraft ("帮我装 WordCraft", "免费的 Word", "pasang ArtCraft").
+description: Use when someone types /aio:install-artcraft, or wants free apps to open and change the Word, Excel, picture or PDF files Claude makes (the quotation, receipt and ad picture examples from class), or asks to install WordCraft, GridCraft, PhotoCraft, PdfCraft or ArtCraft ("帮我装 WordCraft", "免费的 Word", "pasang ArtCraft").
 ---
 
 # Install the ArtCraft apps

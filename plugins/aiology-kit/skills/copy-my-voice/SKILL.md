@@ -1,6 +1,6 @@
 ---
 name: copy-my-voice
-description: Use when someone types /copy-my-voice, or wants a voiceover in their own voice, wants Claude to copy or clone a voice, or wants to read a script aloud in a copied voice ("用我的声音", "guna suara saya"). Also when they want a copied voice deleted.
+description: Use when someone types /aio:copy-my-voice, or wants a voiceover in their own voice, wants Claude to copy or clone a voice, or wants to read a script aloud in a copied voice ("用我的声音", "guna suara saya"). Also when they want a copied voice deleted.
 ---
 
 # Copy my voice
@@ -23,7 +23,7 @@ $env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Env
 
 ## Step 1: Check
 
-Run `node <helper> check`. If Node.js is missing or it says `NO_KEY`, `BAD_KEY` or `NEEDS_BILLING`, say: "Type /install-voice-tools first. It takes about 10 minutes." Stop there.
+Run `node <helper> check`. If Node.js is missing or it says `NO_KEY`, `BAD_KEY` or `NEEDS_BILLING`, say: "Type /aio:install-voice-tools first. It takes about 10 minutes." Stop there.
 
 If the reply shows a saved voice and they only want a script read, go to step 4.
 

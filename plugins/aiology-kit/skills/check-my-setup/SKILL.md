@@ -1,6 +1,6 @@
 ---
 name: check-my-setup
-description: Use when someone says something isn't working, they're stuck, Claude gives wrong answers, or they see an error, an upgrade or limit message, a question they don't understand, or a phone that can't connect. Also when they type /check-my-setup or say "check my setup", "help", "帮我检查", "不能用", "semak setup", "tak jalan". Use it before giving general advice: it knows this class's setup.
+description: Use when someone says something isn't working, they're stuck, Claude gives wrong answers, or they see an error, an upgrade or limit message, a question they don't understand, or a phone that can't connect. Also when they type /aio:check-my-setup or say "check my setup", "help", "帮我检查", "不能用", "semak setup", "tak jalan". Use it before giving general advice, because it knows this class's setup.
 ---
 
 # Check my setup
@@ -17,7 +17,7 @@ You find what's wrong with their company folder and fix it after one yes. The pe
 
 List every file in the open folder, hidden ones too, and read CLAUDE.md and every note.
 
-If there's no CLAUDE.md, the company isn't set up yet. If they described an app problem, give its fix from the last table first. Then add only: "Your company isn't set up yet. Type /set-me-up and answer 8 easy questions. It takes about 10 minutes." Stop there.
+If there's no CLAUDE.md, the company isn't set up yet. If they described an app problem, give its fix from the last table first. Then add only: "Your company isn't set up yet. Type /aio:set-me-up and answer 8 easy questions. It takes about 10 minutes." Stop there.
 
 Otherwise run these 10 checks:
 
@@ -42,9 +42,9 @@ Check these only when they mention one, or it's set up here. Add any problem to 
 
 | App | It works when | If not |
 |---|---|---|
-| ArtCraft apps | The app they need is in `ArtCraft\<App>` under `%LOCALAPPDATA%\Programs` or Program Files (Mac: `<App>.app` in Applications) | Type /install-artcraft. If a file looks wrong in the app, keep the copy and open it in Word or Excel: the apps are early versions |
-| WhatsApp | `.mcp.json` here has a `whatsapp` entry, GOWA answers at `http://127.0.0.1:3000/app/info` (with the password from `gowa/.env` in the home folder), and the WhatsApp status says logged in | Not running: run `start-gowa` in the home folder's `gowa` folder. Logged out: type /connect-whatsapp to link the spare phone again. No entry: type /connect-whatsapp |
-| Metricool | A Metricool tool is found, and its brand list shows Instagram or Facebook connected | Type /connect-metricool. Posts won't schedule after 20 this month on the free plan: that's the limit, not a fault |
+| ArtCraft apps | The app they need is in `ArtCraft\<App>` under `%LOCALAPPDATA%\Programs` or Program Files (Mac: `<App>.app` in Applications) | Type /aio:install-artcraft. If a file looks wrong in the app, keep the copy and open it in Word or Excel: the apps are early versions |
+| WhatsApp | `.mcp.json` here has a `whatsapp` entry, GOWA answers at `http://127.0.0.1:3000/app/info` (with the password from `gowa/.env` in the home folder), and the WhatsApp status says logged in | Not running: run `start-gowa` in the home folder's `gowa` folder. Logged out: type /aio:connect-whatsapp to link the spare phone again. No entry: type /aio:connect-whatsapp |
+| Metricool | A Metricool tool is found, and its brand list shows Instagram or Facebook connected | Type /aio:connect-metricool. Posts won't schedule after 20 this month on the free plan: that's the limit, not a fault |
 
 ## Step 2: Report
 
@@ -80,11 +80,11 @@ The app itself is outside the folder. When they describe one of these, give the 
 | Code asks me to upgrade | You're signed in with a free account. Sign out and sign in with your paid one |
 | Claude looks stuck | Scroll down: there may be a question or an Allow button waiting for you |
 | It says I reached my limit | Wait until the time it shows, or follow along on your neighbour's screen |
-| My phone can't see the chat, or Claude doesn't work when the laptop is off | Type /set-up-my-phone |
+| My phone can't see the chat, or Claude doesn't work when the laptop is off | Type /aio:set-up-my-phone |
 | Obsidian shows nothing | In Obsidian, click Open folder as vault and choose this company folder |
-| Claude can't see my Gmail, calendar or Google Drive | Type /connect-google |
-| I can't open the Word, Excel or picture file Claude made | Type /install-artcraft, or open it in Word or Excel if you have them |
-| Claude can't see my WhatsApp, or WhatsApp stopped after a restart | Double-click start-gowa in the gowa folder in your home folder, then start a new chat. Still stuck: type /connect-whatsapp |
-| Claude can't see Metricool or my posts | Type /connect-metricool |
+| Claude can't see my Gmail, calendar or Google Drive | Type /aio:connect-google |
+| I can't open the Word, Excel or picture file Claude made | Type /aio:install-artcraft, or open it in Word or Excel if you have them |
+| Claude can't see my WhatsApp, or WhatsApp stopped after a restart | Double-click start-gowa in the gowa folder in your home folder, then start a new chat. Still stuck: type /aio:connect-whatsapp |
+| Claude can't see Metricool or my posts | Type /aio:connect-metricool |
 
 If it's in neither list, say what you checked, then give them one line to show the trainer: what they did and what they saw.

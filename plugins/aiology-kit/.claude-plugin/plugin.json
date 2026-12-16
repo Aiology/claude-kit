@@ -1,5 +1,6 @@
 {
-  "name": "aiology-kit",
+  "name": "aio",
+  "version": "1.0.0",
   "description": "Sets up Claude for your company, checks and fixes the setup, installs Obsidian, the ArtCraft apps and the video and voice tools, connects Google, WhatsApp and Metricool, and saves the jobs you repeat",
   "author": { "name": "Aiology" }
 }

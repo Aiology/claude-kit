@@ -1,6 +1,6 @@
 ---
 name: install-obsidian
-description: Use when someone types /install-obsidian, or asks to install, download or get Obsidian, or wants to read and change their company notes in an app ("帮我装 Obsidian", "pasang Obsidian").
+description: Use when someone types /aio:install-obsidian, or asks to install, download or get Obsidian, or wants to read and change their company notes in an app ("帮我装 Obsidian", "pasang Obsidian").
 ---
 
 # Install Obsidian
@@ -67,4 +67,4 @@ Reply with only this, in their language, with the real path of the folder that's
 2. "To see your notes: click **Open folder as vault**, choose **<the full path of this folder>**, then click **Open**."
 3. "Change a note in Obsidian and I'll use the new version next time."
 
-If this folder has no notes yet, add: "Type /set-me-up first, so there are notes to look at."
+If this folder has no notes yet, add: "Type /aio:set-me-up first, so there are notes to look at."

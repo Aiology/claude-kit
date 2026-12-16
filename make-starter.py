@@ -8,7 +8,7 @@ import pathlib, zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SKILLS = ROOT / "plugins/aiology-kit/skills"
-PRACTICE = ROOT / "practice"
+PRACTICE = SKILLS / "get-practice-files/files"
 OUT = ROOT / "dist/My Company.zip"
 
 START = """START HERE
@@ -68,8 +68,13 @@ def main():
         # No top folder: Windows "Extract All" already makes one named after the zip.
         z.writestr("START HERE.txt", START.replace("\n", "\r\n").encode("utf-8-sig"))
         for f in sorted(SKILLS.rglob("*")):
-            if f.is_file():
-                z.write(f, ".claude/skills/" + f.relative_to(SKILLS).as_posix())
+            if f.is_file() and "get-practice-files" not in f.parts:
+                arc = ".claude/skills/" + f.relative_to(SKILLS).as_posix()
+                if f.suffix == ".md":
+                    # in the folder the skills run as plain /names
+                    z.writestr(arc, f.read_text(encoding="utf-8").replace("/aio:", "/"))
+                else:
+                    z.write(f, arc)
         for f in sorted(PRACTICE.rglob("*")):
             if f.is_file():
                 name = "About these files.md" if f.name == "README.md" else f.relative_to(PRACTICE).as_posix()

@@ -1,6 +1,6 @@
 ---
 name: connect-google
-description: Use when someone types /connect-google, or wants Claude to work with their Gmail, Google Calendar, Google Drive, Docs, Sheets or Slides ("connect my email", "connect Google", "link my Gmail", "连接 Gmail", "sambung Google"), or when a Google request fails because Claude can't reach their account.
+description: Use when someone types /aio:connect-google, or wants Claude to work with their Gmail, Google Calendar, Google Drive, Docs, Sheets or Slides ("connect my email", "connect Google", "link my Gmail", "连接 Gmail", "sambung Google"), or when a Google request fails because Claude can't reach their account.
 ---
 
 # Connect Google
@@ -29,7 +29,7 @@ Open the page in their browser: on Windows `Start-Process "https://claude.ai/cus
 2. Click **Browse connectors**, and search **Gmail**.
 3. Click **Connect**. On Google's page, choose your Google account and click **Allow**. Tick every box it shows.
 4. Do the same for **Google Calendar** and **Google Drive**.
-5. Come back here, click **+ New** to start a new chat in this folder, and type **/connect-google** again. I'll test it.
+5. Come back here, click **+ New** to start a new chat in this folder, and type **/aio:connect-google** again. I'll test it.
 
 Say why step 5 matters: "I only see connections that were there when this chat started."
 

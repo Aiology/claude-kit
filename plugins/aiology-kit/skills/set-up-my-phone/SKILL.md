@@ -1,6 +1,6 @@
 ---
 name: set-up-my-phone
-description: Use when someone types /set-up-my-phone, or wants to use Claude from their phone, says their phone can't see the chat, Remote Control or /rc isn't working, the laptop keeps sleeping, or wants Claude to work when the laptop is off ("用手机", "手机看不到", "guna telefon").
+description: Use when someone types /aio:set-up-my-phone, or wants to use Claude from their phone, says their phone can't see the chat, Remote Control or /rc isn't working, the laptop keeps sleeping, or wants Claude to work when the laptop is off ("用手机", "手机看不到", "guna telefon").
 ---
 
 # Set up my phone
@@ -64,7 +64,7 @@ Say first: "Claude chat can't open this folder. So I'll make one file with your 
    2. "In **Instructions**, paste this:" then give them this to copy, filled in: `You work for <company>. Use the file For Claude chat.md for our prices, rules and the way we talk. Never make up a price. If something isn't in the file, ask me.`
    3. "Under **Files**, click **+** and add **For Claude chat.md** from the folder I opened."
    4. "On your phone, tap **Projects**, then <company name>, and start a chat there."
-4. **Say:** "When a price or rule changes, change it in this folder first. Then type /set-up-my-phone and say 'update the copy'. I'll remake the file, and you replace it in the project."
+4. **Say:** "When a price or rule changes, change it in this folder first. Then type /aio:set-up-my-phone and say 'update the copy'. I'll remake the file, and you replace it in the project."
 
 When they only ask to update the copy, do steps 1 and 4: remake the file, open the folder, and say "In the project on claude.ai, remove the old **For Claude chat.md** and add the new one."
 
