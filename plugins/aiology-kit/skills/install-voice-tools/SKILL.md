@@ -7,6 +7,8 @@ description: Use when someone types /aio:install-voice-tools, or wants Claude to
 
 Claude makes voiceovers with Mistral, a separate AI company. It needs Node.js on the laptop and the person's own Mistral key. You set both up, test it, and play them a sample.
 
+If they don't want a paid account and a ready-made English voice is enough, offer /aio:free-voice instead: free, no key, runs on the laptop.
+
 ## Rules for this install
 
 - Only from the official places below.

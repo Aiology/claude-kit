@@ -23,7 +23,7 @@ $env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Env
 
 ## Step 1: Check
 
-Run `node <helper> check`. If Node.js is missing or it says `NO_KEY`, `BAD_KEY` or `NEEDS_BILLING`, say: "Type /aio:install-voice-tools first. It takes about 10 minutes." Stop there.
+Run `node <helper> check`. If Node.js is missing or it says `NO_KEY`, `BAD_KEY` or `NEEDS_BILLING`, say: "Type /aio:install-voice-tools first. It takes about 10 minutes. If you only need a voiceover and don't mind a ready-made English voice, /aio:free-voice is free and needs no key." Stop there.
 
 If the reply shows a saved voice and they only want a script read, go to step 4.
 

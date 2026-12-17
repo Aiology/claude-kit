@@ -14,6 +14,7 @@ Skills that set Claude up for your company, and install the tools for the class 
 | `/aio:install-video-tools` | Installs what Claude needs to make videos (Node.js, FFmpeg, HyperFrames) and checks it works |
 | `/aio:install-voice-tools` | Sets up Mistral voice: Node.js and your own Mistral key, then plays a test |
 | `/aio:copy-my-voice` | Copies your own voice from a 30-second recording and reads your scripts in it |
+| `/aio:free-voice` | Free voiceovers on your laptop with Kokoro: no key, no cost. Ready-made English voices, not your own |
 | `/aio:install-artcraft` | Installs free apps to open and change the files Claude makes: WordCraft (like Word), GridCraft (like Excel), PhotoCraft (like Photoshop), PdfCraft. Early versions: check files before you send them |
 | `/aio:connect-whatsapp` | Links a spare WhatsApp number (with GOWA, not made by WhatsApp), so Claude drafts replies, follows up missed calls and starts calls, each only after your yes |
 | `/aio:connect-metricool` | Connects Metricool, so Claude plans your Instagram and Facebook posts and saves them for you to check. Free plan: 20 scheduled posts a month |
@@ -68,6 +69,7 @@ The trainer can also hand out **My Company.zip**: a folder with the skills and t
 | `/aio:install-video-tools` | 安装做视频的工具 |
 | `/aio:install-voice-tools` | 设置 Mistral 声音工具 |
 | `/aio:copy-my-voice` | 用你自己的声音读稿 |
+| `/aio:free-voice` | 免费读稿（Kokoro，在电脑上运行，只有英文现成声音） |
 | `/aio:install-artcraft` | 安装免费软件，打开和修改 Claude 做的 Word、Excel 和图片（试用版，发出前要检查） |
 | `/aio:connect-whatsapp` | 连接一个备用 WhatsApp 号码，Claude 写回复、跟进未接电话，你同意才发 |
 | `/aio:connect-metricool` | 连接 Metricool，Claude 帮你安排 Instagram 和 Facebook 帖子，你检查后才排期 |
