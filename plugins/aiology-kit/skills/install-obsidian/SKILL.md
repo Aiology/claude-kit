@@ -56,7 +56,7 @@ Backup: open `https://obsidian.md/download` for them, as on Windows.
 
 Check the file from step 1 exists now.
 
-If this is their work folder (not Desktop, Downloads, Documents or the home folder itself) and there's no `.obsidian/daily-notes.json`, write that file (make the `.obsidian` folder if needed) with exactly `{"folder":"4 Daily","format":"YYYY-MM-DD","autorun":false}`. It makes Obsidian's "today" button open the daily diary that /set-me-up keeps in `4 Daily`. Don't change other files in `.obsidian`.
+If this is their work folder (not Desktop, Downloads, Documents or the home folder itself) and there's no `.obsidian/daily-notes.json`, write that file (make the `.obsidian` folder if needed) with exactly `{"folder":"0 Inbox/Daily","format":"YYYY-MM-DD","template":"_templates/Daily note","autorun":false}`. It makes Obsidian's "today" button open the daily diary that /set-me-up keeps in `0 Inbox/Daily`. Don't change other files in `.obsidian`.
 
 Then open the app:
 

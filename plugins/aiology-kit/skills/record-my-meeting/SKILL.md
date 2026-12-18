@@ -62,9 +62,9 @@ Say "Talk for 8 seconds after I start, like you would in the meeting." Run `node
 ## Step 3: Record
 
 1. Ask what the meeting is about, for the file name.
-2. Make the notes file path: `<work folder>/Meetings/<YYYY-MM-DD> <topic>.md` (make `Meetings` if it isn't there).
+2. Make the notes file path: `<work folder>/1 My Work/Meetings/<YYYY-MM-DD> <topic>.md` (make `Meetings` if it isn't there; with no `1 My Work` folder, use `<work folder>/Meetings`).
 3. Start `node <helper> start "<notes file>"` (add the mic name if they chose one, and the free-way options) **as a background task**, so it keeps running while you talk with them. It writes a new line every 30 seconds.
-4. Say: "Recording now. The notes fill in every 30 seconds in Meetings. Keep this app open and the laptop awake and plugged in. Say 'stop recording' when you're done." It stops by itself after 4 hours.
+4. Say: "Recording now. The notes fill in every 30 seconds in the Meetings folder. Keep this app open and the laptop awake and plugged in. Say 'stop recording' when you're done." It stops by itself after 4 hours.
 5. During the meeting they can ask you things ("what did Ahmad say about the price?"). Read the notes file and answer. Don't stop the recording.
 
 ## Step 4: Stop and write the minutes

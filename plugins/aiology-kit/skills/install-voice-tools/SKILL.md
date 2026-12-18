@@ -50,7 +50,7 @@ Run `node <helper> check`.
 
 ## Step 3: Test
 
-Run `node <helper> say "Hello. This is a test of my new voice tools." "<work folder>/3 Finished work/voice-test.mp3"`, using the `3 Finished work` folder if it exists, otherwise the work folder. Then play it: Windows `Start-Process "<file>"`, Mac `open "<file>"`.
+Run `node <helper> say "Hello. This is a test of my new voice tools." "<work folder>/1 My Work/Finished work/voice-test.mp3"`, using the `1 My Work/Finished work` folder if it exists, otherwise the work folder. Then play it: Windows `Start-Process "<file>"`, Mac `open "<file>"`.
 
 ## Step 4: Finish
 

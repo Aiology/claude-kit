@@ -45,7 +45,7 @@ Run `node <helper> copy "<recording>" "<their name> voice"`. Say: "Mistral keeps
 
 1. Ask what it's for and how long, or take the script they gave you.
 2. If you write it: their words where you have them, short sentences, written to be spoken, about 150 words for a minute. No brackets, tags or quote marks. Show it and wait for their OK.
-3. Save the script in `3 Finished work` (or the work folder).
+3. Save the script in this month's folder in `1 My Work/Finished work` (for example `2026-12`), or in the work folder if there's no `1 My Work`.
 4. Make 3 versions: `node <helper> say "<script file>" "<folder>/voice 1.mp3"`, then `voice 2` and `voice 3`. Open the folder for them.
 5. Say: "Listen to all 3 and keep the one that sounds most like you. If one sentence sounds wrong, I'll make the whole thing again. I don't patch single lines."
 

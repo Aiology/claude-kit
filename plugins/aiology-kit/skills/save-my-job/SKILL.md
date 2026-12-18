@@ -49,7 +49,7 @@ Reply in their language, in plain words:
 3. "Open a new chat in this folder to use it."
 4. Anything missing from their notes that this job needs each time, such as payment terms. Skip this if there's nothing.
 
-If `2 Jobs/My jobs.md` exists, add "saved" to this job's last column. The setup made that file, so you don't need to ask.
+If `0 Home/Home.md` has a jobs table, write "saved: /<name>" in this job's Status column, or add a row for it (`2 Jobs/My jobs.md` in older setups: add "saved" to its last column). The setup made that table, so you don't need to ask.
 
 ## Fixing a saved job
 

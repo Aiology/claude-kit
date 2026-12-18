@@ -40,7 +40,7 @@ Run `node <helper> voices` and show the list in plain words. `af_heart` is the d
 
 1. Ask what it's for and how long, or take the script they gave you.
 2. If you write it: short sentences, written to be spoken, about 150 words for a minute. Write numbers and prices as words ("one hundred and twenty ringgit"). Spell local names the way they sound ("Seh-jook" for Sejuk) so the voice says them right. Show it and wait for their OK.
-3. Save the script as a .txt file in `3 Finished work` (or the work folder).
+3. Save the script as a .txt file in this month's folder in `1 My Work/Finished work` (for example `2026-12`), or in the work folder if there's no `1 My Work`.
 4. Run `node <helper> say "<script file>" "<folder>/voiceover.wav" <voice>`. Add a speed after the voice if they want it faster or slower (`1.1` or `0.9`).
 5. The first time, it downloads the voice model (about 90 MB) before it starts. After that it works without internet. A one-minute script takes about a minute or two to make.
 6. Play it: Windows `Start-Process "<file>"`, Mac `open "<file>"`.

@@ -75,4 +75,4 @@ Reply with only this, in their language:
 4. Only if HyperFrames was updated: "Start a new chat before you make your next video, so Claude reads the new video skills."
 5. One line: "Our ArtCraft apps don't update here. To get their newest version, type /install-artcraft."
 
-If the folder has a `4 Daily` folder, add one line to today's note there (`YYYY-MM-DD.md`; make it if it isn't there): `HH:MM · Updated my tools: <what changed>. Not done: <what failed, or nothing>`.
+If the folder has a `0 Inbox/Daily` folder (`4 Daily` in older setups), add one line to today's note there (`YYYY-MM-DD.md`; make it from `_templates/Daily note.md` if it isn't there), under `## Done today` when that heading is there: `HH:MM · Updated my tools: <what changed>. Not done: <what failed, or nothing>`.
