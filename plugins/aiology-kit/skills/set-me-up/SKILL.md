@@ -22,7 +22,7 @@ Before your first message, list every file in the folder and open the business o
 |---|---|
 | Empty, or only business files | Carry on |
 | A `Practice files` folder | Leave it alone. It belongs to a made-up company. Don't read it for their answers |
-| A `CLAUDE.md` made by this kit | Ask what changed, update only those notes, stop |
+| A `CLAUDE.md` made by this kit | Ask what changed, update only those notes. If there's no `4 Daily` folder yet, add it, today's note and the diary rule from step 3. Stop |
 | Desktop, Downloads, Documents or a home folder itself, or someone's code | Ask for their company name, make a folder with that name inside Documents, and tell them: "Click the folder name under the message box, choose Open folder, pick Documents, then <name>. Then type /set-me-up again." |
 
 When their files answer a question, skip it and say so in one line: "I found your price list, so I'll skip that one."
@@ -54,7 +54,12 @@ CLAUDE.md                  how to work for this company (template below)
 1 Company/How we sound.md  their sample reply, and 3 to 5 things you noticed in it
 2 Jobs/My jobs.md          the job table from step 4
 3 Finished work/           save what you make here
+4 Daily/<YYYY-MM-DD>.md    the daily diary: one note a day, one line for each job
 ```
+
+Name today's note by the laptop's date, for example `4 Daily/2026-12-22.md`. It starts with `# <date>` and one line: `<HH:MM> · Set up the company notes. Not done: <what they skipped, or "nothing">`.
+
+So Obsidian's "today" button opens this diary: if `.obsidian/daily-notes.json` isn't in the folder, write it (make the `.obsidian` folder if needed) with exactly `{"folder":"4 Daily","format":"YYYY-MM-DD","autorun":false}`.
 
 Leave their own files where they are. If they sent the price list in the chat, write it into Prices.md. Write only what they told you. Anything they skipped goes under "Still to fill in" in About.md.
 
@@ -86,6 +91,7 @@ Read the notes in `1 Company` before every job. Prices come only from <Prices.md
 
 ## Looking after these notes
 - Keep them up to date as you learn. Ask before you delete anything or change a file I put here.
+- After each job, add one line to today's note in `4 Daily` (`YYYY-MM-DD.md`; make it if it isn't there): `HH:MM · <the job>: <what's done>. Not done: <what's left>`. Add lines, never change old ones or mine. Never say something was sent or paid unless I said so.
 - Keep IC numbers, bank details and customers' phone numbers out.
 ```
 
@@ -103,4 +109,5 @@ Reply with only this, in their language:
 2. Their 3 first jobs and the hours each takes now.
 3. Proof: one short customer reply, written right now with their prices, their rules and their way of talking.
 4. One next step: "Start a new chat in this folder and give me the real thing for job 1."
-5. One line: "Next, type /install-obsidian to read and change your notes in a free app. If something looks wrong later, type /check-my-setup."
+5. One line: "Every job I do gets a line in your daily diary in `4 Daily`, so you can see what I did each day. Add your own lines too."
+6. One line: "Next, type /install-obsidian to read and change your notes in a free app. If something looks wrong later, type /check-my-setup."

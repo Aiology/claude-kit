@@ -54,7 +54,11 @@ Backup: open `https://obsidian.md/download` for them, as on Windows.
 
 ## Step 4: Check it worked, and open it
 
-Check the file from step 1 exists now. Then open the app:
+Check the file from step 1 exists now.
+
+If the folder has a `4 Daily` folder (the daily diary from /set-me-up) and no `.obsidian/daily-notes.json`, write that file (make the `.obsidian` folder if needed) with exactly `{"folder":"4 Daily","format":"YYYY-MM-DD","autorun":false}`. It makes Obsidian's "today" button open their diary. Don't change other files in `.obsidian`.
+
+Then open the app:
 
 - Windows: `Start-Process "$env:LOCALAPPDATA\Programs\Obsidian\Obsidian.exe"`
 - Mac: `open -a Obsidian`
@@ -66,5 +70,6 @@ Reply with only this, in their language, with the real path of the folder that's
 1. "Obsidian is installed and open."
 2. "To see your notes: click **Open folder as vault**, choose **<the full path of this folder>**, then click **Open**."
 3. "Change a note in Obsidian and I'll use the new version next time."
+4. Only if there's a `4 Daily` folder: "To see what I did today, click the calendar button on the left (**Open today's daily note**). If this folder was already open in Obsidian, close Obsidian and open it again first."
 
 If this folder has no notes yet, add: "Type /set-me-up first, so there are notes to look at."
