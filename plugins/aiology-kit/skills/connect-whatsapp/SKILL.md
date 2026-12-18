@@ -18,7 +18,7 @@ You install GOWA, link their phone, connect it to this folder, and test it. Clau
 - **Say this before anything else, and keep every word:** "GOWA isn't made by WhatsApp. WhatsApp's rules don't allow unofficial apps, so WhatsApp can block the number. Use a spare number, not your main business or personal number." Go on only after they say yes and have a spare number on a phone with them.
 - Get GOWA only from `github.com/aldinokemal/go-whatsapp-web-multidevice`. Find the newest files at run time. Never use a version number from memory.
 - Before you download, say each file name, where it comes from, and its size in MB. Ask "OK?" and wait for yes.
-- Install it in a `gowa` folder in their home folder, never in the company folder.
+- Install it in a `gowa` folder in their home folder, never in the work folder.
 - **The password is like a key.** You make it with a command, it goes into `gowa/.env` on this laptop, and you never print it, show it, or write it in a note or the chat. Don't print `.env` or `.mcp.json`.
 - Every message: show the exact text and who it goes to, and send only after they say yes to that message. Every call: name the person and number, and call only after a yes.
 - Record a call only when everyone on the call agrees.
@@ -107,7 +107,7 @@ Check: `GET /devices` shows one device, logged in. If not, ask them to scan agai
 
 ## Step 7: Connect it to this folder
 
-Add a `whatsapp` entry to `.mcp.json` in the company folder. If the file is there, keep every other entry. Write the entry with the word `GOWA_AUTH` in place of the password:
+Add a `whatsapp` entry to `.mcp.json` in the work folder. If the file is there, keep every other entry. Write the entry with the word `GOWA_AUTH` in place of the password:
 
 ```json
 {
@@ -139,7 +139,7 @@ If the tools aren't there: check GOWA is running (step 1), then that `.mcp.json`
 
 ## Doing the jobs (any later chat)
 
-**1. Who is waiting.** List chats, keep the ones where the last message isn't from them, and read each. Draft a reply for each from the notes in `1 Company` (prices only from the price list; leave a blank for anything not in it). Show each draft with the person's name. Send one only after a yes to that draft.
+**1. Who is waiting.** List chats, keep the ones where the last message isn't from them, and read each. Draft a reply for each from the notes in `1 Basics` (prices only from the price list; leave a blank for anything not in it). Show each draft with the person's name. Send one only after a yes to that draft.
 
 **2. Missed calls.** The call list isn't in the WhatsApp tools, so ask GOWA directly: `GET /call/logs?limit=50`. Keep calls in, not from them (`is_from_me` false), from the last day. GOWA doesn't mark which were missed, and only sees calls while it's running: count a call as missed if nobody on this side sent a message or made a call back to them after it, and ask them to confirm the list. Draft a short WhatsApp follow-up for each. Send only after a yes to each.
 

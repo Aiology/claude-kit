@@ -1,11 +1,11 @@
 ---
 name: set-me-up
-description: Use when someone types /set-me-up or /aio:set-me-up, or a business owner or staff member says "set me up", "set up my company", "帮我设置", "开始设置", "tolong setup", or opens a new company folder and wants Claude to learn their business, prices, rules and repeat jobs. Also use when they want to update what Claude knows about their company.
+description: Use when someone types /set-me-up or /aio:set-me-up, or a business owner, staff member or agent says "set me up", "set up my company", "set up my work", "帮我设置", "开始设置", "tolong setup", or opens a new work folder and wants Claude to learn their business, prices, rules and repeat jobs. Also use when they want to update what Claude knows about their company.
 ---
 
 # Set me up
 
-You turn an empty folder into their company's second brain: plain notes Claude reads before every job. The person in front of you runs a business and has probably never used this app. They answer easy questions. You do all the work.
+You turn an empty folder into a second brain for their work: plain notes Claude reads before every job. The person in front of you may own a business, work for one, or work on their own (an agent, a freelancer). They have probably never used this app. They answer easy questions. You do all the work.
 
 ## How to talk
 
@@ -21,17 +21,18 @@ Before your first message, list every file in the folder and open the business o
 | What you see | Do this |
 |---|---|
 | Empty, or only business files | Carry on |
+| A `.obsidian` folder | Obsidian is already open on this folder. Leave it alone and carry on |
 | A `Practice files` folder | Leave it alone. It belongs to a made-up company. Don't read it for their answers |
 | A `CLAUDE.md` made by this kit | Ask what changed, update only those notes. If there's no `4 Daily` folder yet, add it, today's note and the diary rule from step 3. Stop |
-| Desktop, Downloads, Documents or a home folder itself, or someone's code | Ask for their company name, make a folder with that name inside Documents, and tell them: "Click the folder name under the message box, choose Open folder, pick Documents, then <name>. Then type /set-me-up again." |
+| Desktop, Downloads, Documents or a home folder itself, or someone's code | Ask what to call the folder (their business, their team, or their own name), make a folder with that name inside Documents, and tell them: "Click the folder name under the message box, choose Open folder, pick Documents, then <name>. Then type /set-me-up again." |
 
 When their files answer a question, skip it and say so in one line: "I found your price list, so I'll skip that one."
 
 ## Step 2: Ask 8 questions
 
-Before question 1, say: "8 easy questions, about 10 minutes. Say skip any time. Please leave out customers' IC numbers, bank details and phone numbers."
+Before question 1, say: "8 easy questions, about 10 minutes. Say skip any time. Please leave out customers' IC numbers, bank details and phone numbers." If Obsidian is open on this folder (there's a `.obsidian` folder), add: "Keep Obsidian open: your notes appear on the left as we go."
 
-1. What's your company called, and what do you sell?
+1. What do you do, and what do you sell? (Example: I'm a property agent in Klang. Or: I do the bookings at a dental clinic.)
 2. Who buys from you?
 3. What are your prices? (Drag your price list, or a photo of it, into this chat. Or type your top 5.)
 4. What should I never do, and why? (Example: never give more than 5% discount, because our margin is small.)
@@ -47,17 +48,17 @@ If they give several answers at once, take them all and move to the next unanswe
 Make exactly this in the current folder:
 
 ```
-CLAUDE.md                  how to work for this company (template below)
-1 Company/About.md         what they sell, who buys, who works there
-1 Company/Prices.md        the price list, or a line pointing to their own file
-1 Company/Rules.md         always and never
-1 Company/How we sound.md  their sample reply, and 3 to 5 things you noticed in it
+CLAUDE.md                  how to work for them (template below)
+1 Basics/About.md          what they do and sell, who buys, who they work with
+1 Basics/Prices.md         the price list, or a line pointing to their own file
+1 Basics/Rules.md          always and never
+1 Basics/How we sound.md   their sample reply, and 3 to 5 things you noticed in it
 2 Jobs/My jobs.md          the job table from step 4
 3 Finished work/           save what you make here
 4 Daily/<YYYY-MM-DD>.md    the daily diary: one note a day, one line for each job
 ```
 
-Name today's note by the laptop's date, for example `4 Daily/2026-12-22.md`. It starts with `# <date>` and one line: `<HH:MM> · Set up the company notes. Not done: <what they skipped, or "nothing">`.
+Name today's note by the laptop's date, for example `4 Daily/2026-12-22.md`. It starts with `# <date>` and one line: `<HH:MM> · Set up my notes. Not done: <what they skipped, or "nothing">`.
 
 So Obsidian's "today" button opens this diary: if `.obsidian/daily-notes.json` isn't in the folder, write it (make the `.obsidian` folder if needed) with exactly `{"folder":"4 Daily","format":"YYYY-MM-DD","autorun":false}`.
 
@@ -66,14 +67,14 @@ Leave their own files where they are. If they sent the price list in the chat, w
 `CLAUDE.md` is this, filled in and kept under 45 lines. Keep the five headings, translated if the notes are in another language:
 
 ```markdown
-# <Company>: how to work for us
+# <Business, team or their name>: how to work for us
 <!-- aiology-kit -->
 
 ## 1. Who we are
-We are <what they do>, for <who buys>. You help <who uses this> with <the writing jobs they repeat>. Talk to me in <language>, in plain words.
+<"We are", or "I am" if they work alone> <what they do>, for <who buys>. You help <who uses this> with <the writing jobs they repeat>. Talk to me in <language>, in plain words.
 
 ## 2. Where to look
-Read the notes in `1 Company` before every job. Prices come only from <Prices.md or their file>. Copy our way of talking from `How we sound.md`.
+Read the notes in `1 Basics` before every job. Prices come only from <Prices.md or their file>. Copy our way of talking from `How we sound.md`.
 <only if a Practice files folder is here:> `Practice files` belong to a made-up company. Use them only when I ask.
 
 ## 3. Our rules
@@ -105,9 +106,9 @@ In `My jobs.md`, list every job in a table, most hours first: job, times a week,
 
 Reply with only this, in their language:
 
-1. One line: their company is set up.
+1. One line: their notes are set up.
 2. Their 3 first jobs and the hours each takes now.
 3. Proof: one short customer reply, written right now with their prices, their rules and their way of talking.
 4. One next step: "Start a new chat in this folder and give me the real thing for job 1."
 5. One line: "Every job I do gets a line in your daily diary in `4 Daily`, so you can see what I did each day. Add your own lines too."
-6. One line: "Next, type /install-obsidian to read and change your notes in a free app. If something looks wrong later, type /check-my-setup."
+6. One line: "Open any note in Obsidian to read or change it. I use the new version next time. If something looks wrong later, type /check-my-setup." If Obsidian isn't installed (no `.obsidian` folder here), say instead: "Next, type /install-obsidian to read and change your notes in a free app."

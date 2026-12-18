@@ -1,6 +1,6 @@
 ---
 name: get-practice-files
-description: Use when someone types /get-practice-files or /aio:get-practice-files, or says they have no files to practise with, wants the class practice files, "the made-up company", "Sejuk Aircond", "练习文件" or "fail latihan". Copies the kit's practice files from a made-up company into their company folder.
+description: Use when someone types /get-practice-files or /aio:get-practice-files, or says they have no files to practise with, wants the class practice files, "the made-up company", "Sejuk Aircond", "练习文件" or "fail latihan". Copies the kit's practice files from a made-up company into their work folder.
 ---
 
 # Get practice files
@@ -15,4 +15,4 @@ The kit carries files from Sejuk Aircond, a made-up aircond company: a price lis
 4. If `CLAUDE.md` is here and has no line about practice files, add this line under "2. Where to look": "`Practice files` belong to a made-up company. Use them only when I ask."
 5. Reply in their language, in two lines: the practice files are in `Practice files`, and everyone in them is made up. Then list the files and the lesson each one is for, from `About these files.md`.
 
-If this folder is Desktop, Downloads, Documents or a home folder itself, ask them to open their company folder first: "Click the folder name under the message box, choose Open folder, and pick your company folder. Then type this again."
+If this folder is Desktop, Downloads, Documents or a home folder itself, ask them to open their work folder first: "Click the folder name under the message box, choose Open folder, and pick your work folder. Then type this again."

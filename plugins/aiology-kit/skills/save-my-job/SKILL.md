@@ -34,7 +34,7 @@ List anything you're not sure about.
 <one short input and the good result they approved, with customer names taken out. If it shows prices, add: "Read today's prices from the price list.">
 ```
 
-Details that belong to today's customer go only in the example. Prices, staff names and rules that can change stay in the company notes; point to them.
+Details that belong to today's customer go only in the example. Prices, staff names and rules that can change stay in the work notes; point to them.
 
 ## Test it
 

@@ -1,6 +1,6 @@
-"""Build dist/My Company.zip: a company folder with the kit's skills and the practice files inside.
+"""Build dist/My Company.zip: a work folder with the kit's skills and the practice files inside.
 
-Students unzip it, rename it to their company and open it in Claude's Code tab.
+Students unzip it, rename it to their business, team or own name and open it in Claude's Code tab.
 The skills then run as plain /names, such as /set-me-up.
 Run: python3 make-starter.py
 """
@@ -13,14 +13,14 @@ OUT = ROOT / "dist/My Company.zip"
 
 START = """START HERE
 
-1. Rename this folder to your company's name.
+1. Rename this folder to your business, your team or your own name.
 2. Open the Claude app and click Code.
 3. Open this folder.
-4. Type /set-me-up and answer the questions.
+4. Type /install-obsidian, then open this folder in Obsidian.
+5. Type /set-me-up and answer the questions.
 
 Other things you can type:
   /check-my-setup     when something isn't working
-  /install-obsidian   gets the free app for reading your notes
   /connect-google     links your Gmail, calendar and Google Drive
   /set-up-my-phone    use Claude from your phone
   /save-my-job        after a job went well, so you can repeat it
@@ -41,14 +41,14 @@ Practice files: a made-up company, for when you have no files of your own.
 
 从这里开始
 
-1. 把这个文件夹改成你公司的名字。
+1. 把这个文件夹改成你的生意、团队或自己的名字。
 2. 打开 Claude 桌面版，按 Code。
 3. 打开这个文件夹。
-4. 输入 /set-me-up，然后回答问题。
+4. 输入 /install-obsidian，再用 Obsidian 打开这个文件夹。
+5. 输入 /set-me-up，然后回答问题。
 
 其他指令：
   /check-my-setup     哪里不对的时候
-  /install-obsidian   安装免费的笔记软件
   /connect-google     连接 Gmail、Google 日历和 Google Drive
   /set-up-my-phone    用手机使用 Claude
   /save-my-job        工作做得好，存起来下次再用

@@ -61,5 +61,5 @@ Reply with only this, in their language:
 
 1. "The video tools are ready."
 2. "Close the Claude app fully, then open it again. That loads the new video skills."
-3. "Then start a new chat in your company folder and say what you want, for example: Make a 15-second reel from the clips in my Videos folder. Big captions, our colours."
-4. "Keep your videos in their own folder, not in your company notes. Video files are big."
+3. "Then start a new chat in your work folder and say what you want, for example: Make a 15-second reel from the clips in my Videos folder. Big captions, our colours."
+4. "Keep your videos in their own folder, not in your work notes. Video files are big."

@@ -5,7 +5,7 @@ description: Use when someone says something isn't working, they're stuck, Claud
 
 # Check my setup
 
-You find what's wrong with their company folder and fix it after one yes. The person runs a business, is new to this app, and the trainer may be busy with someone else.
+You find what's wrong with their work folder and fix it after one yes. The person owns a business, works for one, or works on their own, is new to this app, and the trainer may be busy with someone else.
 
 ## How to talk
 
@@ -17,13 +17,13 @@ You find what's wrong with their company folder and fix it after one yes. The pe
 
 List every file in the open folder, hidden ones too, and read CLAUDE.md and every note.
 
-If there's no CLAUDE.md, the company isn't set up yet. If they described an app problem, give its fix from the last table first. Then add only: "Your company isn't set up yet. Type /set-me-up and answer 8 easy questions. It takes about 10 minutes." Stop there.
+If there's no CLAUDE.md, their notes aren't set up yet. If they described an app problem, give its fix from the last table first. Then add only: "Your notes aren't set up yet. Type /set-me-up and answer 8 easy questions. It takes about 10 minutes." Stop there.
 
 Otherwise run these 10 checks:
 
 | # | Check | It passes when |
 |---|---|---|
-| 1 | Right folder | It's one company's folder, not Desktop, Downloads, Documents, OneDrive or the home folder itself |
+| 1 | Right folder | It's one work folder (one business, team or person), not Desktop, Downloads, Documents, OneDrive or the home folder itself |
 | 2 | Instructions | CLAUDE.md is there |
 | 3 | 5 parts | CLAUDE.md has: who we are, where to look, our rules, what good work looks like, what to do when not sure (in any language) |
 | 4 | Clear rules | A new staff member could follow every rule without guessing: a number, a reason, what to do instead. "Good price" and "be professional" fail |
@@ -81,7 +81,7 @@ The app itself is outside the folder. When they describe one of these, give the 
 | Claude looks stuck | Scroll down: there may be a question or an Allow button waiting for you |
 | It says I reached my limit | Wait until the time it shows, or follow along on your neighbour's screen |
 | My phone can't see the chat, or Claude doesn't work when the laptop is off | Type /set-up-my-phone |
-| Obsidian shows nothing | In Obsidian, click Open folder as vault and choose this company folder |
+| Obsidian shows nothing | In Obsidian, click Open folder as vault and choose this work folder |
 | Claude can't see my Gmail, calendar or Google Drive | Type /connect-google |
 | I can't open the Word, Excel or picture file Claude made | Type /install-artcraft, or open it in Word or Excel if you have them |
 | Claude can't see my WhatsApp, or WhatsApp stopped after a restart | Double-click start-gowa in the gowa folder in your home folder, then start a new chat. Still stuck: type /connect-whatsapp |

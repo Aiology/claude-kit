@@ -1,11 +1,11 @@
 # Claude Kit
 
-Skills that set Claude up for your company, and install the tools for the class examples. You type each one in Claude's message box, starting with `/`.
+Skills that set Claude up for your work (your business, your team or just you), and install the tools for the class examples. You type each one in Claude's message box, starting with `/`.
 
 | Type this | When |
 |---|---|
-| `/set-me-up` | First. Claude asks 8 easy questions and learns your business |
-| `/install-obsidian` | Gets Obsidian, a free app for reading and changing your notes |
+| `/install-obsidian` | First. Gets Obsidian, a free app for reading and changing your notes |
+| `/set-me-up` | Next. Claude asks 8 easy questions and learns your work |
 | `/connect-google` | Links your Gmail, Google Calendar and Google Drive, then tests each one |
 | `/set-up-my-phone` | Lets your phone control Claude on this laptop, and makes a copy of your notes for Claude chat when the laptop is off |
 | `/check-my-setup` | Whenever something isn't working. Claude checks 10 things and fixes them when you say yes |
@@ -29,13 +29,15 @@ You need the Claude desktop app and a paid Claude plan. You don't need a GitHub 
 2. Click **Add**, then **Add marketplace**, and paste `Aiology/claude-kit`.
 3. Find **aio** and click **Add**.
 
-**2. Make your company folder.** In Documents, make a new folder with your company's name.
+**2. Make your work folder.** In Documents, make a new folder named after your business, your team or yourself.
 
-**3. Open it in Claude.** Open the Claude desktop app, click **Code**, choose **Local**, then **Open folder**, and pick your company folder.
+**3. Open it in Claude.** Open the Claude desktop app, click **Code**, choose **Local**, then **Open folder**, and pick that folder.
 
-**4. Type `/set-me-up`** and answer the questions. Then type `/install-obsidian`.
+**4. Type `/install-obsidian`**, then open the same folder in Obsidian.
 
-Type `/` in the message box to see every skill in the kit. In the list they show as `aio:set-me-up` and so on; typing the short name works too. Only if Claude says it doesn't know `/set-me-up`, type `/aio:set-me-up`. In the list they show as `aio:set-me-up` and so on; typing the short name works too. Only if Claude says it doesn't know `/set-me-up`, type `/aio:set-me-up`.
+**5. Type `/set-me-up`** and answer the questions. Your notes appear in Obsidian as you go.
+
+Type `/` in the message box to see every skill in the kit. In the list they show as `aio:set-me-up` and so on; typing the short name works too. Only if Claude says it doesn't know `/set-me-up`, type `/aio:set-me-up`.
 
 ## Or use the starter folder
 
@@ -60,12 +62,12 @@ The trainer can also hand out **My Company.zip**: a folder with the skills and t
 
 ## 中文
 
-**开始（上课的方法）**：打开 claude.ai/customize/plugins，按 **Add** → **Add marketplace**，贴上 `Aiology/claude-kit`，再加 **aio**。在 Documents 里用公司名字开一个新文件夹。打开 Claude 桌面版，按 **Code** → **Local** → **Open folder**，选这个文件夹，输入 **/set-me-up**，然后回答问题。
+**开始（上课的方法）**：打开 claude.ai/customize/plugins，按 **Add** → **Add marketplace**，贴上 `Aiology/claude-kit`，再加 **aio**。在 Documents 里开一个新文件夹，用你的生意、团队或自己的名字。打开 Claude 桌面版，按 **Code** → **Local** → **Open folder**，选这个文件夹。先输入 **/install-obsidian**，用 Obsidian 打开同一个文件夹；再输入 **/set-me-up**，然后回答问题，你的笔记会出现在 Obsidian 里。
 
 | 输入 | 什么时候用 |
 |---|---|
-| `/set-me-up` | 第一步，Claude 认识你的生意 |
-| `/install-obsidian` | 安装免费的笔记软件 |
+| `/install-obsidian` | 第一步，安装免费的笔记软件 |
+| `/set-me-up` | 第二步，Claude 认识你的工作 |
 | `/connect-google` | 连接 Gmail、Google 日历和 Google Drive |
 | `/set-up-my-phone` | 用手机控制电脑上的 Claude |
 | `/install-video-tools` | 安装做视频的工具 |
