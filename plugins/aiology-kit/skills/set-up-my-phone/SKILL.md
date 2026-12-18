@@ -36,17 +36,17 @@ Say: "On your phone, install the **Claude** app by Anthropic from the App Store 
 
 Say:
 
-1. "Type **/rc** in this chat and press Enter."
+1. "At the top right of this chat, turn on **Remote Control**." (If they can't find it: "Type **/rc** in this chat and press Enter." It does the same.)
 2. "On your phone, tap **Code**. You'll see your chats. Tap this one."
 3. "Send **hello** from your phone."
 
-When a message like "hello" arrives after this step, it came from the phone: say "It works. Your phone is connected to this chat." Then give the tip: "/rc connects one chat. To connect every new chat by itself, open Claude's **Settings**, then **Code**, and turn on **Connect new sessions to Remote Control**."
+When a message like "hello" arrives after this step, it came from the phone: say "It works. Your phone is connected to this chat." Then give the tip: "The switch connects one chat. To connect every new chat by itself, open Claude's **Settings**, then **Code**, and turn on **Connect new sessions to Remote Control**."
 
 ### If it doesn't work
 
 | What they see | What to tell them |
 |---|---|
-| The chat isn't in the list on the phone | Same email on both? Laptop online? Pull down on the list to refresh. Type /rc again in the chat you want. |
+| The chat isn't in the list on the phone | Same email on both? Laptop online? Is **Remote Control** on at the top right of that chat? Pull down on the list to refresh. |
 | No **Code** on the phone | Update the Claude app. Code needs a paid plan, the same one as the laptop. |
 | It worked, then stopped | The laptop slept, the lid closed, the Claude app on the laptop closed, or the Wi-Fi dropped. Fix that and tap the chat again. |
 | Still stuck | "Show the trainer: phone step, and what the phone shows." |
