@@ -23,7 +23,7 @@ Before your first message, list every file in the folder and open the business o
 | Empty, or only business files | Carry on |
 | A `.obsidian` folder | Obsidian is already open on this folder. Leave it alone and carry on |
 | A `Practice files` folder | Leave it alone. It belongs to a made-up company. Don't read it for their answers |
-| A `CLAUDE.md` made by this kit | Ask what changed, update only those notes. If there's no `4 Daily` folder yet, add it, today's note and the diary rule from step 3. Stop |
+| A `CLAUDE.md` made by this kit | Ask what changed, update only those notes. If there's no `4 Daily` folder yet, add it, today's note and the diary rule from step 3. If there's no `0 Drop here` folder, add it and the Drop here line in "Where to look". Stop |
 | Desktop, Downloads, Documents or a home folder itself, or someone's code | Ask what to call the folder (their business, their team, or their own name), make a folder with that name inside Documents, and tell them: "Click the folder name under the message box, choose Open folder, pick Documents, then <name>. Then type /set-me-up again." |
 
 When their files answer a question, skip it and say so in one line: "I found your price list, so I'll skip that one."
@@ -59,6 +59,7 @@ Make exactly this in the current folder:
 
 ```
 CLAUDE.md                  how to work for them (template below)
+0 Drop here/               where they drop today's files: photos, receipts, CVs, a customer's chat
 1 Basics/About.md          what they do and sell, who buys, who they work with
 1 Basics/Prices.md         the price list, or a line pointing to their own file
 1 Basics/Rules.md          always and never
@@ -84,7 +85,8 @@ Leave their own files where they are. If they sent the price list in the chat, w
 <"We are", or "I am" if they work alone> <what they do>, for <who buys>. You help <who uses this> with <the writing jobs they repeat>. Talk to me in <language>, in plain words.
 
 ## 2. Where to look
-Read the notes in `1 Basics` before every job. Prices come only from <Prices.md or their file>. Copy our way of talking from `How we sound.md`.
+Read the notes in `1 Basics` before every job, and any file I put there (a brochure, a menu, an old quotation I liked). Prices come only from <Prices.md or their file>. Copy our way of talking from `How we sound.md`.
+Files in `0 Drop here` are for today's job: read them when I say "use the files in Drop here", or when a job needs papers I didn't paste. Ask before you move or delete them.
 <only if a Practice files folder is here:> `Practice files` belong to a made-up company. Use them only when I ask.
 
 ## 3. Our rules
@@ -102,7 +104,7 @@ Read the notes in `1 Basics` before every job. Prices come only from <Prices.md 
 
 ## Looking after these notes
 - Keep them up to date as you learn. Ask before you delete anything or change a file I put here.
-- After each job, add one line to today's note in `4 Daily` (`YYYY-MM-DD.md`; make it if it isn't there): `HH:MM · <the job>: <what's done>. Not done: <what's left>`. Add lines, never change old ones or mine. Never say something was sent or paid unless I said so.
+- After each job, even a quick one, add one line to today's note in `4 Daily` (`YYYY-MM-DD.md`; make it if it isn't there): `HH:MM · <the job>: <what's done>. Not done: <what's left>`. Add lines, never change old ones or mine. Never say something was sent or paid unless I said so.
 - Keep IC numbers, bank details and customers' phone numbers out.
 ```
 
@@ -120,5 +122,5 @@ Reply with only this, in their language:
 2. Their 3 first jobs and the hours each takes now.
 3. Proof: one short customer reply, written right now with their prices, their rules and their way of talking.
 4. One next step: "Start a new chat in this folder and give me the real thing for job 1."
-5. One line: "Every job I do gets a line in your daily diary in `4 Daily`, so you can see what I did each day. Add your own lines too."
+5. Two lines: "Drop today's files (photos, receipts, CVs) in `0 Drop here` and say: use the files in Drop here. Put files that are true every day (a brochure, a menu, an old quotation you liked) in `1 Basics`." and "Every job I do gets a line in your daily diary in `4 Daily`, so you can see what I did each day. Add your own lines too."
 6. One line: "Open any note in Obsidian to read or change it. I use the new version next time. If something looks wrong later, type /check-my-setup." If Obsidian isn't installed (no `.obsidian` folder here), say instead: "Next, type /install-obsidian to read and change your notes in a free app."
