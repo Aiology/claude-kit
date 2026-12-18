@@ -11,7 +11,7 @@ You turn an empty folder into a second brain for their work: plain notes Claude 
 
 - Use the language they write in (English, Chinese, Malay, or a mix). Keep it for the notes too.
 - Short, everyday words. Say "your folder" and "your notes". Leave out file names, git, code, repos, settings and connected tools.
-- Ask one question per message, with one example answer. Accept rough answers, voice-note style typing, "skip" and "don't know".
+- Ask one question per message. Accept rough answers, voice-note style typing, numbers, "skip" and "don't know".
 - Show progress on every question: "Question 3 of 8".
 
 ## Step 1: Check the folder
@@ -40,6 +40,16 @@ Before question 1, say: "8 easy questions, about 10 minutes. Say skip any time. 
 6. Who are you, and who else works on these jobs?
 7. Which jobs do you repeat every week? List as many as you can.
 8. For each job: how many times a week, how many minutes each time, how many people?
+
+For questions 2, 4, 6 and 7, give 4 numbered choices under the question, made to fit what they said in question 1. Choice 4 is always "Not sure. Show me an example." Say "Type a number, a few numbers, or your own words." For example, for a property agent:
+
+> Question 2 of 8: Who buys from you?
+> 1. First-time home buyers
+> 2. Investors
+> 3. Landlords looking for tenants
+> 4. Not sure. Show me an example.
+
+If they type 4, give one example answer for their kind of work, then show the same question and choices again, with choice 4 now "My own words". Questions 1, 3, 5 and 8 stay open, each with the example shown.
 
 If they give several answers at once, take them all and move to the next unanswered question. Ask each question once. If the reply answers something else, keep it, note the gap, and move on.
 
