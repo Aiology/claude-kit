@@ -29,7 +29,6 @@ For video and voice:
   /install-video-tools   /install-voice-tools   /copy-my-voice
   /free-voice   free English voiceovers, no key needed
   /record-my-meeting   writes down a meeting as it happens, then the minutes
-  /record-my-meeting   writes down a meeting as it happens, then the minutes
 
 More apps:
   /install-artcraft    free apps to open the Word, Excel and picture files
@@ -57,7 +56,6 @@ Practice files: a made-up company, for when you have no files of your own.
 视频和声音：
   /install-video-tools   /install-voice-tools   /copy-my-voice
   /free-voice   免费英文读稿，不用 key
-  /record-my-meeting   录会议，写下文字和会议记录
   /record-my-meeting   录会议，写下文字和会议记录
 
 其他软件：

@@ -1,23 +1,35 @@
 #!/usr/bin/env node
-// Claude Kit meeting helper: records the laptop mic in 30-second parts and writes a live transcript
-// with Mistral Voxtral. Needs Node 18+, FFmpeg, and the Mistral key from /aio:install-voice-tools
-// (MISTRAL_API_KEY, or the file .mistral-key in your home folder). This script never prints the key.
+// Claude Kit meeting helper: records the laptop mic in 30-second parts and writes a live transcript.
+// Two ways to turn speech into words:
+//   Mistral (default when there is a key): best for mixed English and Chinese, about US$0.24 an hour.
+//     Key from /install-voice-tools (MISTRAL_API_KEY, or the file .mistral-key in your home folder).
+//   Free, on this laptop (Whisper, no key, works offline after one download): used when there is no key,
+//     or with --free. One language per meeting (--lang english|chinese|malay), weaker on accents and noise.
+// Needs Node 18+ and FFmpeg. This script never prints the key.
 //
-//   node meeting.mjs check                          FFmpeg, key and a mic all there?
-//   node meeting.mjs mics                           list the mics
-//   node meeting.mjs test ["<mic>"]                 record 8 seconds and show what it heard
-//   node meeting.mjs start "<notes.md>" ["<mic>"]   record until stop (or 4 hours), writing into notes.md
-//   node meeting.mjs stop "<notes.md>"              ask a running recording to finish
+//   node meeting.mjs check [--free]                    FFmpeg, a way to transcribe, and a mic all there?
+//   node meeting.mjs install-free [--model base]       install the free one (about 600 MB, once)
+//   node meeting.mjs mics                              list the mics
+//   node meeting.mjs test ["<mic>"]                    record 8 seconds and show what it heard
+//   node meeting.mjs start "<notes.md>" ["<mic>"]      record until stop (or 4 hours), writing into notes.md
+//   node meeting.mjs stop "<notes.md>"                 ask a running recording to finish
 //
+// Options for test and start: --free  --lang english|chinese|malay  --model small|base (base = faster, rougher)
 // --input <audio file> stands in for the mic (plays the file in real time); used to test this script.
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { spawn, spawnSync } from "node:child_process";
+import { createRequire } from "node:module";
+import { pathToFileURL } from "node:url";
 
 const KEYFILE = path.join(os.homedir(), ".mistral-key");
 const URL = "https://api.mistral.ai/v1/audio/transcriptions";
 const MODEL = "voxtral-small-transcribe-3-0";
+const FREE = path.join(os.homedir(), ".aio", "free-voice");   // shared with /free-voice
+const FREE_PKG = "@huggingface/transformers@3.8.1";
+const FREE_MODELS = { small: "onnx-community/whisper-small", base: "onnx-community/whisper-base" };
+const LANGS = { english: "english", en: "english", chinese: "chinese", zh: "chinese", mandarin: "chinese", malay: "malay", ms: "malay", bm: "malay" };
 const PART = 30;            // seconds per part
 const STALL = 20;           // no new sound data for this long = the mic froze; restart it
 const MAX_HOURS = 4;
@@ -37,11 +49,29 @@ const NOISE = [
 const out = (s) => process.stdout.write(s + "\n");
 const die = (s) => { out(s); process.exit(1); };
 
-function key() {
+function keyOrEmpty() {
   const file = [KEYFILE, KEYFILE + ".txt"].find((f) => fs.existsSync(f));
-  const k = (process.env.MISTRAL_API_KEY || (file ? fs.readFileSync(file, "utf8") : "")).trim();
-  if (!k) die("NO_KEY: no Mistral key yet. Type /aio:install-voice-tools first.");
-  return k;
+  return (process.env.MISTRAL_API_KEY || (file ? fs.readFileSync(file, "utf8") : "")).trim();
+}
+
+const freeInstalled = () => fs.existsSync(path.join(FREE, "node_modules", "@huggingface", "transformers", "package.json"));
+
+// Which way to transcribe: Mistral if there is a key (unless --free), else the free one if installed.
+function engine() {
+  const k = opt.free ? "" : keyOrEmpty();
+  if (k) return { name: "mistral", key: k, label: "Mistral" };
+  if (freeInstalled()) return { name: "free", label: `free, on this laptop, ${opt.lang}` };
+  die(opt.free ? "FREE_NOT_INSTALLED" : "NO_ENGINE: no Mistral key and the free one isn't installed.");
+}
+
+let asr = null;   // the free model, loaded once
+async function freeModel() {
+  if (asr) return asr;
+  const req = createRequire(path.join(FREE, "package.json"));
+  const M = await import(pathToFileURL(req.resolve("@huggingface/transformers")).href);
+  const pipeline = M.pipeline ?? M.default.pipeline;
+  asr = await pipeline("automatic-speech-recognition", FREE_MODELS[opt.model], { dtype: "q8", device: "cpu" });
+  return asr;
 }
 
 function hasFfmpeg() {
@@ -83,13 +113,28 @@ function pickMic(asked) {
   return list.find((m) => /usb|boya|rode|jabra|headset|external/i.test(m)) || list[0];
 }
 
-// Loudness of a 16-bit mono WAV, in dB (0 = loudest).
-function level(file) {
+// The samples of a 16-bit mono WAV as numbers from -1 to 1 (finds the data chunk, whatever the header holds).
+function samples(file) {
   const b = fs.readFileSync(file);
-  if (b.length < 1000) return -Infinity;
-  let sum = 0, n = 0;
-  for (let i = 44; i + 1 < b.length; i += 2) { const v = b.readInt16LE(i) / 32768; sum += v * v; n++; }
-  return n ? 10 * Math.log10(sum / n || 1e-12) : -Infinity;
+  let i = 12, start = 44, end = b.length;
+  while (i + 8 <= b.length) {
+    const id = b.toString("ascii", i, i + 4), size = b.readUInt32LE(i + 4);
+    if (id === "data") { start = i + 8; end = Math.min(b.length, start + (size || b.length)); break; }
+    i += 8 + size + (size % 2);
+  }
+  const n = Math.max(0, Math.floor((end - start) / 2));
+  const a = new Float32Array(n);
+  for (let j = 0; j < n; j++) a[j] = b.readInt16LE(start + j * 2) / 32768;
+  return a;
+}
+
+// Loudness of a part, in dB (0 = loudest).
+function level(file) {
+  const a = samples(file);
+  if (a.length < 500) return -Infinity;
+  let sum = 0;
+  for (const v of a) sum += v * v;
+  return 10 * Math.log10(sum / a.length || 1e-12);
 }
 
 function clean(text) {
@@ -101,10 +146,18 @@ function clean(text) {
   return text;
 }
 
-async function transcribe(file, k) {
+async function transcribe(file, eng) {
   const boosted = file.replace(/\.wav$/, ".boost.wav");
-  spawnSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", "-i", file, "-af", BOOST, boosted]);
+  spawnSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", "-i", file, "-af", BOOST, "-ac", "1", "-ar", "16000", boosted]);
   const src = fs.existsSync(boosted) ? boosted : file;
+  if (eng.name === "free") {
+    try {
+      const model = await freeModel();
+      const r = await model(samples(src), { task: "transcribe", language: opt.lang, chunk_length_s: 30 });
+      return clean(r.text || "");
+    } finally { fs.rmSync(boosted, { force: true }); }
+  }
+  const k = eng.key;
   let err = "";
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
@@ -129,25 +182,46 @@ async function transcribe(file, k) {
 const hhmm = (d) => d.toTimeString().slice(0, 5);
 const hhmmss = (d) => d.toTimeString().slice(0, 8);
 const argv = process.argv.slice(2);
-const fileOpt = argv.includes("--input") ? argv.splice(argv.indexOf("--input"), 2)[1] : "";
+const take = (name) => (argv.includes(name) ? argv.splice(argv.indexOf(name), 2)[1] || "" : "");
+const flag = (name) => (argv.includes(name) ? (argv.splice(argv.indexOf(name), 1), true) : false);
+const fileOpt = take("--input");
+const opt = { free: flag("--free"), lang: take("--lang") || "english", model: take("--model") || "small" };
+opt.lang = LANGS[opt.lang.toLowerCase()] || die(`UNKNOWN_LANGUAGE: ${opt.lang}. Use english, chinese or malay.`);
+if (!FREE_MODELS[opt.model]) die(`UNKNOWN_MODEL: ${opt.model}. Use small or base.`);
 const [cmd, ...args] = argv;
 
 if (cmd === "check") {
   if (!hasFfmpeg()) die("NO_FFMPEG");
-  key();
-  const r = await fetch("https://api.mistral.ai/v1/models", { headers: { Authorization: `Bearer ${key()}` } }).catch(() => null);
-  if (!r) die("NO_INTERNET");
-  if (r.status === 401) die("BAD_KEY");
+  const eng = engine();
+  if (eng.name === "mistral") {
+    const r = await fetch("https://api.mistral.ai/v1/models", { headers: { Authorization: `Bearer ${eng.key}` } }).catch(() => null);
+    if (!r) die("NO_INTERNET");
+    if (r.status === 401) die("BAD_KEY");
+  }
   const list = mics();
   if (!list.length) die("NO_MIC");
-  out(`OK mics: ${list.join(" | ")}`);
+  out(`OK engine: ${eng.name} | mics: ${list.join(" | ")}`);
+} else if (cmd === "install-free") {
+  const [maj] = process.versions.node.split(".").map(Number);
+  if (maj < 18) die("OLD_NODE");
+  fs.mkdirSync(FREE, { recursive: true });
+  const pkg = path.join(FREE, "package.json");
+  if (!fs.existsSync(pkg)) fs.writeFileSync(pkg, JSON.stringify({ name: "aio-free-voice", private: true }, null, 2));
+  if (!freeInstalled()) {
+    out("Installing the free speech-to-text (a few minutes)...");
+    const r = spawnSync(`npm install ${FREE_PKG} --no-audit --no-fund --loglevel=error`, { cwd: FREE, stdio: "inherit", shell: true });
+    if (r.status !== 0 || !freeInstalled()) die("INSTALL_FAILED");
+  }
+  out(`Downloading the ${opt.model} speech model (once)...`);
+  try { await freeModel(); } catch (e) { die(`DOWNLOAD_FAILED: ${e.message}`); }
+  out("OK free speech-to-text ready");
 } else if (cmd === "mics") {
   if (!hasFfmpeg()) die("NO_FFMPEG");
   const list = mics();
   out(list.length ? list.join("\n") : "NO_MIC");
 } else if (cmd === "test") {
   if (!hasFfmpeg()) die("NO_FFMPEG");
-  const k = key();
+  const eng = engine();
   const mic = fileOpt ? "file" : pickMic(args[0]);
   const tmp = path.join(os.tmpdir(), `aio-mic-test-${process.pid}.wav`);
   out(`Listening on: ${mic} (8 seconds, talk now)`);
@@ -155,7 +229,19 @@ if (cmd === "check") {
   const db = level(tmp);
   if (!(db > -90)) die("MIC_SILENT: the mic sent no sound. Check the laptop lets apps use the microphone.");
   out(`Level: ${db.toFixed(0)} dB${db < -50 ? " (quiet: move closer or use a plug-in mic)" : ""}`);
-  try { out(`HEARD: ${(await transcribe(tmp, k)) || "(no words)"}`); }
+  try {
+    out(`HEARD (${eng.label}): ${(await transcribe(tmp, eng)) || "(no words)"}`);
+    if (eng.name === "free") {
+      // Time one full 30-second part (the 8 seconds, repeated) to see if this laptop keeps up.
+      const clip = samples(tmp), part = new Float32Array(16000 * PART);
+      for (let i = 0; i < part.length && clip.length; i++) part[i] = clip[i % clip.length];
+      const t0 = Date.now();
+      await (await freeModel())(part, { task: "transcribe", language: opt.lang, chunk_length_s: 30 });
+      const per30 = (Date.now() - t0) / 1000;
+      out(`SPEED: 30 seconds of talk takes about ${Math.max(1, Math.round(per30))} second${Math.round(per30) > 1 ? "s" : ""} to write on this laptop` +
+        (per30 > 25 ? (opt.model === "small" ? ". Too slow to keep up: use --model base." : ". Too slow to keep up: it will finish writing after the meeting.") : "."));
+    }
+  }
   catch (e) { die(e.message === "BAD_KEY" || e.message === "NEEDS_BILLING" ? e.message : `ERROR ${e.message}`); }
   finally { fs.rmSync(tmp, { force: true }); }
 } else if (cmd === "stop") {
@@ -165,7 +251,8 @@ if (cmd === "check") {
 } else if (cmd === "start") {
   if (!args[0]) die("USAGE: start <notes.md> [mic]");
   if (!hasFfmpeg()) die("NO_FFMPEG");
-  const k = key();
+  const eng = engine();
+  if (eng.name === "free") await freeModel();
   const notes = path.resolve(args[0]);
   const stopFile = notes + ".stop";
   fs.rmSync(stopFile, { force: true });
@@ -187,7 +274,7 @@ if (cmd === "check") {
       const { file, at } = queue.shift();
       try {
         if (level(file) < QUIET_DB) { fs.rmSync(file, { force: true }); continue; }
-        const text = await transcribe(file, k);
+        const text = await transcribe(file, eng);
         if (text) append(`**${hhmmss(at)}** ${text}\n\n`);
         fs.rmSync(file, { force: true });
         failed = 0;
@@ -201,8 +288,8 @@ if (cmd === "check") {
   }
 
   let run = 0, stopping = false;
-  out(`RECORDING from ${mic} into ${notes}`);
-  append(`_Recording started ${hhmm(begun)} (${mic})_\n\n`);
+  out(`RECORDING from ${mic} into ${notes} (${eng.label})`);
+  append(`_Recording started ${hhmm(begun)} (${mic}; speech to text: ${eng.label})_\n\n`);
   const deadline = Date.now() + MAX_HOURS * 3600e3;
 
   while (!stopping) {
@@ -252,6 +339,7 @@ if (cmd === "check") {
       }
     }
   }
+  if (queue.length > 1) out(`CATCHING UP: ${queue.length} parts still to write`);
   while (writing || queue.length) { await drain(); await new Promise((res) => setTimeout(res, 500)); }
   append(`_Recording stopped ${hhmm(new Date())}_\n`);
   fs.rmSync(stopFile, { force: true });
@@ -262,5 +350,5 @@ if (cmd === "check") {
   rmEmpty(path.dirname(audio));
   out(`STOPPED. Transcript: ${notes}`);
 } else {
-  out("node meeting.mjs check | mics | test [mic] | start <notes.md> [mic] | stop <notes.md>");
+  out("node meeting.mjs check | install-free | mics | test [mic] | start <notes.md> [mic] | stop <notes.md>  (--free --lang --model)");
 }
