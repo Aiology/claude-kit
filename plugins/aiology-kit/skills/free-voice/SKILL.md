@@ -1,11 +1,11 @@
 ---
 name: free-voice
-description: Use when someone types /aio:free-voice, or wants Claude to read a script aloud or make a voiceover for free, without a key, card or paid account, or asks about Kokoro ("免费的声音", "suara percuma"). Ready-made English voices only; to sound like themselves they need /aio:copy-my-voice.
+description: Use when someone types /free-voice or /aio:free-voice, or wants Claude to read a script aloud or make a voiceover for free, without a key, card or paid account, or asks about Kokoro ("免费的声音", "suara percuma"). Ready-made English voices only; to sound like themselves they need /copy-my-voice.
 ---
 
 # Free voice (Kokoro)
 
-Kokoro is a free voice tool that runs on the laptop itself. No key, no account, no cost. It reads English scripts in ready-made voices. It can't copy their own voice and doesn't speak Chinese or Malay; for that, point them to /aio:install-voice-tools and /aio:copy-my-voice (Mistral, paid).
+Kokoro is a free voice tool that runs on the laptop itself. No key, no account, no cost. It reads English scripts in ready-made voices. It can't copy their own voice and doesn't speak Chinese or Malay; for that, point them to /install-voice-tools and /copy-my-voice (Mistral, paid).
 
 The helper `kokoro.mjs` sits in this skill's folder. Find its full path first and use it as `<helper>` below.
 
@@ -52,4 +52,4 @@ Reply with only this, in their language:
 
 1. "Your voiceover is saved in <folder>. It cost nothing and was made on this laptop."
 2. "Next time, just say: read this script aloud."
-3. "Want it to sound like you instead? Type /aio:copy-my-voice. That uses Mistral and costs a few sen."
+3. "Want it to sound like you instead? Type /copy-my-voice. That uses Mistral and costs a few sen."

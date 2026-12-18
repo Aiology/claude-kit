@@ -1,6 +1,6 @@
 ---
 name: install-video-tools
-description: Use when someone types /aio:install-video-tools, or wants Claude to make or edit videos, reels or animations on their laptop (the reel demo from class), or asks to install HyperFrames, Node.js or FFmpeg ("帮我装做视频的工具", "pasang tools video").
+description: Use when someone types /install-video-tools or /aio:install-video-tools, or wants Claude to make or edit videos, reels or animations on their laptop (the reel demo from class), or asks to install HyperFrames, Node.js or FFmpeg ("帮我装做视频的工具", "pasang tools video").
 ---
 
 # Install the video tools

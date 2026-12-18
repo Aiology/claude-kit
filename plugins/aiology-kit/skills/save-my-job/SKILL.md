@@ -1,6 +1,6 @@
 ---
 name: save-my-job
-description: Use when someone types /aio:save-my-job, or has just finished a job with Claude and wants to repeat it without explaining again, or says "save this job", "save this as a helper", "make this a skill", "next time just do this", "把这个存起来", "下次直接这样做", "simpan kerja ni". Also use when a saved job gave a wrong result and they want it fixed for good.
+description: Use when someone types /save-my-job or /aio:save-my-job, or has just finished a job with Claude and wants to repeat it without explaining again, or says "save this job", "save this as a helper", "make this a skill", "next time just do this", "把这个存起来", "下次直接这样做", "simpan kerja ni". Also use when a saved job gave a wrong result and they want it fixed for good.
 ---
 
 # Save my job

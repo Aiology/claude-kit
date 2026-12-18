@@ -1,6 +1,6 @@
 ---
 name: connect-whatsapp
-description: Use when someone types /aio:connect-whatsapp, or wants Claude to read WhatsApp chats, draft WhatsApp replies, follow up missed calls or make a WhatsApp call (the WhatsApp demo from class), or asks about GOWA ("connect my WhatsApp", "连接 WhatsApp", "sambung WhatsApp"). Also use later for "who is waiting on WhatsApp", "follow up my missed calls", "call this customer on WhatsApp", or when WhatsApp stops working.
+description: Use when someone types /connect-whatsapp or /aio:connect-whatsapp, or wants Claude to read WhatsApp chats, draft WhatsApp replies, follow up missed calls or make a WhatsApp call (the WhatsApp demo from class), or asks about GOWA ("connect my WhatsApp", "连接 WhatsApp", "sambung WhatsApp"). Also use later for "who is waiting on WhatsApp", "follow up my missed calls", "call this customer on WhatsApp", or when WhatsApp stops working.
 ---
 
 # Connect WhatsApp
@@ -89,7 +89,7 @@ Make a start file in `<gowa>`:
 
 Run it. Wait up to 30 seconds for `/app/info` to answer. If the `voip` part says `unavailable` or `failed`, carry on: messages still work, only calls don't.
 
-Say: "GOWA runs in a small window called **WhatsApp for Claude**. Leave it open. If you close it or restart the laptop, double-click **start-gowa** in the gowa folder in your home folder, or type /aio:connect-whatsapp and I'll start it."
+Say: "GOWA runs in a small window called **WhatsApp for Claude**. Leave it open. If you close it or restart the laptop, double-click **start-gowa** in the gowa folder in your home folder, or type /connect-whatsapp and I'll start it."
 
 Then ask: "Do you want it to start by itself when the laptop starts? OK?" Only on yes:
 
@@ -128,7 +128,7 @@ Then swap in the real value without showing it:
 
 Add this rule under "Our rules" in CLAUDE.md, and tell them you did: "WhatsApp: draft first. Send a message, or start a call, only after I say yes to it."
 
-Then say: "Click **+ New** to start a new chat in this folder, and type /aio:connect-whatsapp again. I'll test it. If the app asks whether to use the **whatsapp** server from this folder, click Allow." Say why: "I only see connections that were there when this chat started."
+Then say: "Click **+ New** to start a new chat in this folder, and type /connect-whatsapp again. I'll test it. If the app asks whether to use the **whatsapp** server from this folder, click Allow." Say why: "I only see connections that were there when this chat started."
 
 ## Step 8: Test (in the new chat)
 

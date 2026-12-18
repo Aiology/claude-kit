@@ -1,6 +1,6 @@
 ---
 name: get-practice-files
-description: Use when someone types /aio:get-practice-files or /aio:get-practice-files, or says they have no files to practise with, wants the class practice files, "the made-up company", "Sejuk Aircond", "练习文件" or "fail latihan". Copies the kit's practice files from a made-up company into their company folder.
+description: Use when someone types /get-practice-files or /aio:get-practice-files, or says they have no files to practise with, wants the class practice files, "the made-up company", "Sejuk Aircond", "练习文件" or "fail latihan". Copies the kit's practice files from a made-up company into their company folder.
 ---
 
 # Get practice files

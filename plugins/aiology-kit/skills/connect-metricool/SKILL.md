@@ -1,6 +1,6 @@
 ---
 name: connect-metricool
-description: Use when someone types /aio:connect-metricool, or wants Claude to plan, write or schedule Instagram or Facebook posts, or asks to connect Metricool ("connect Metricool", "schedule my posts", "帮我排帖子", "连接 Metricool", "sambung Metricool"), or when a Metricool request fails because Claude can't reach it.
+description: Use when someone types /connect-metricool or /aio:connect-metricool, or wants Claude to plan, write or schedule Instagram or Facebook posts, or asks to connect Metricool ("connect Metricool", "schedule my posts", "帮我排帖子", "连接 Metricool", "sambung Metricool"), or when a Metricool request fails because Claude can't reach it.
 ---
 
 # Connect Metricool
@@ -37,7 +37,7 @@ Open `https://claude.ai/customize/connectors` for them and send these steps as o
 1. "If it asks, sign in with the same account you use in this app."
 2. "Click **Browse connectors** and search **Metricool**. Click it, then **Connect**."
 3. "On Metricool's page, sign in and click **Grant access**."
-4. "Come back here, click **+ New** to start a new chat in this folder, and type **/aio:connect-metricool** again. I'll test it."
+4. "Come back here, click **+ New** to start a new chat in this folder, and type **/connect-metricool** again. I'll test it."
 
 Say why step 4 matters: "I only see connections that were there when this chat started."
 

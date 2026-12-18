@@ -1,13 +1,13 @@
 ---
 name: install-voice-tools
-description: Use when someone types /aio:install-voice-tools, or wants Claude to read text aloud or make voiceovers with Mistral (the voice demo from class), or asks to set up Mistral, Voxtral or their Mistral key ("帮我设置声音", "pasang tools suara").
+description: Use when someone types /install-voice-tools or /aio:install-voice-tools, or wants Claude to read text aloud or make voiceovers with Mistral (the voice demo from class), or asks to set up Mistral, Voxtral or their Mistral key ("帮我设置声音", "pasang tools suara").
 ---
 
 # Install the voice tools
 
 Claude makes voiceovers with Mistral, a separate AI company. It needs Node.js on the laptop and the person's own Mistral key. You set both up, test it, and play them a sample.
 
-If they don't want a paid account and a ready-made English voice is enough, offer /aio:free-voice instead: free, no key, runs on the laptop.
+If they don't want a paid account and a ready-made English voice is enough, offer /free-voice instead: free, no key, runs on the laptop.
 
 ## Rules for this install
 
@@ -57,5 +57,5 @@ Run `node <helper> say "Hello. This is a test of my new voice tools." "<company 
 Reply with only this, in their language:
 
 1. "The voice tools are ready. You just heard Mistral's ready-made voice."
-2. "To make it sound like you, type /aio:copy-my-voice. You'll need a quiet room for 30 seconds."
+2. "To make it sound like you, type /copy-my-voice. You'll need a quiet room for 30 seconds."
 3. "Your key is saved on this laptop only. Never share it, and never paste it in a chat."

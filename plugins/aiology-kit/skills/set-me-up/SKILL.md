@@ -1,6 +1,6 @@
 ---
 name: set-me-up
-description: Use when someone types /aio:set-me-up, or a business owner or staff member says "set me up", "set up my company", "帮我设置", "开始设置", "tolong setup", or opens a new company folder and wants Claude to learn their business, prices, rules and repeat jobs. Also use when they want to update what Claude knows about their company.
+description: Use when someone types /set-me-up or /aio:set-me-up, or a business owner or staff member says "set me up", "set up my company", "帮我设置", "开始设置", "tolong setup", or opens a new company folder and wants Claude to learn their business, prices, rules and repeat jobs. Also use when they want to update what Claude knows about their company.
 ---
 
 # Set me up
@@ -23,7 +23,7 @@ Before your first message, list every file in the folder and open the business o
 | Empty, or only business files | Carry on |
 | A `Practice files` folder | Leave it alone. It belongs to a made-up company. Don't read it for their answers |
 | A `CLAUDE.md` made by this kit | Ask what changed, update only those notes, stop |
-| Desktop, Downloads, Documents or a home folder itself, or someone's code | Ask for their company name, make a folder with that name inside Documents, and tell them: "Click the folder name under the message box, choose Open folder, pick Documents, then <name>. Then type /aio:set-me-up again." |
+| Desktop, Downloads, Documents or a home folder itself, or someone's code | Ask for their company name, make a folder with that name inside Documents, and tell them: "Click the folder name under the message box, choose Open folder, pick Documents, then <name>. Then type /set-me-up again." |
 
 When their files answer a question, skip it and say so in one line: "I found your price list, so I'll skip that one."
 
@@ -103,4 +103,4 @@ Reply with only this, in their language:
 2. Their 3 first jobs and the hours each takes now.
 3. Proof: one short customer reply, written right now with their prices, their rules and their way of talking.
 4. One next step: "Start a new chat in this folder and give me the real thing for job 1."
-5. One line: "Next, type /aio:install-obsidian to read and change your notes in a free app. If something looks wrong later, type /aio:check-my-setup."
+5. One line: "Next, type /install-obsidian to read and change your notes in a free app. If something looks wrong later, type /check-my-setup."
