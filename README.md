@@ -16,6 +16,7 @@ Skills that set Claude up for your work (your business, your team or just you), 
 | `/copy-my-voice` | Copies your own voice from a 30-second recording and reads your scripts in it |
 | `/free-voice` | Free voiceovers on your laptop with Kokoro: no key, no cost. Ready-made English voices, not your own |
 | `/record-my-meeting` | Records a meeting through the laptop mic, writes the words down as it goes, then the minutes and to-dos. With your Mistral key (about RM1 an hour, best for mixed languages), or free on your laptop with no key (one language per meeting) |
+| `/update-my-tools` | Updates the class tools already on your laptop (HyperFrames, FFmpeg, Obsidian) and says what changed. Set it as a weekly timed job |
 | `/install-artcraft` | Installs free apps to open and change the files Claude makes: WordCraft (like Word), GridCraft (like Excel), PhotoCraft (like Photoshop), PdfCraft. Early versions: check files before you send them |
 | `/connect-whatsapp` | Links a spare WhatsApp number (with GOWA, not made by WhatsApp), so Claude drafts replies, follows up missed calls and starts calls, each only after your yes |
 | `/connect-metricool` | Connects Metricool, so Claude plans your Instagram and Facebook posts and saves them for you to check. Free plan: 20 scheduled posts a month |
@@ -75,6 +76,7 @@ The trainer can also hand out **My Company.zip**: a folder with the skills and t
 | `/copy-my-voice` | 用你自己的声音读稿 |
 | `/free-voice` | 免费读稿（Kokoro，在电脑上运行，只有英文现成声音） |
 | `/record-my-meeting` | 用电脑麦克风录会议，边录边写下文字，结束后写会议记录和待办（用 Mistral，每小时约 RM1，适合中英混合；或在电脑上免费转写，不用 key，每场一种语言） |
+| `/update-my-tools` | 更新课上装的工具（HyperFrames、FFmpeg、Obsidian），说明改了什么。可设成每周自动跑一次 |
 | `/install-artcraft` | 安装免费软件，打开和修改 Claude 做的 Word、Excel 和图片（试用版，发出前要检查） |
 | `/connect-whatsapp` | 连接一个备用 WhatsApp 号码，Claude 写回复、跟进未接电话，你同意才发 |
 | `/connect-metricool` | 连接 Metricool，Claude 帮你安排 Instagram 和 Facebook 帖子，你检查后才排期 |
